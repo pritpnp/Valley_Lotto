@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "kind": "ended",
+    "game_number": "1682",
+    "name": "$160 Million Cash Blowout",
+    "severity": "info",
+    "message": "A game ENDED sales: #1682 $160 Million Cash Blowout (ended 11/20/2026). Started 03/2024.",
+    "owned": false,
+    "details": {
+      "on_sale_date": "03/2024",
+      "sales_end_date": "11/20/2026",
+      "claim_deadline": null,
+      "price": 30.0
+    }
+  },
+  {
+    "kind": "ended",
+    "game_number": "1706",
+    "name": "GAME OF THRONES\u2122",
+    "severity": "info",
+    "message": "A game ENDED sales: #1706 GAME OF THRONES\u2122 (ended 11/20/2026). Started 09/2024.",
+    "owned": false,
+    "details": {
+      "on_sale_date": "09/2024",
+      "sales_end_date": "11/20/2026",
+      "claim_deadline": null,
+      "price": 10.0
+    }
+  },
+  {
+    "kind": "ended",
+    "game_number": "1771",
+    "name": "Big Bonus Triple Play",
+    "severity": "info",
+    "message": "A game ENDED sales: #1771 Big Bonus Triple Play (ended 11/20/2026). Started 01/2026.",
+    "owned": false,
+    "details": {
+      "on_sale_date": "01/2026",
+      "sales_end_date": "11/20/2026",
+      "claim_deadline": null,
+      "price": 5.0
+    }
+  }
+]
