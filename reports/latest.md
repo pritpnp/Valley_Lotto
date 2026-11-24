@@ -1,10 +1,8 @@
-# Valley Lotto report — 2026-11-24T02:50:27Z
+# Valley Lotto report — 2026-11-24T14:42:46Z
 
-## ⚠️ 3 new alert(s)
+## ✅ No new alerts
 
-- 🔵 A game ENDED sales: #1682 $160 Million Cash Blowout (ended 11/20/2026). Started 03/2024.
-- 🔵 A game ENDED sales: #1706 GAME OF THRONES™ (ended 11/20/2026). Started 09/2024.
-- 🔵 A game ENDED sales: #1771 Big Bonus Triple Play (ended 11/20/2026). Started 01/2026.
+Nothing ended and nothing crossed your low-prize threshold since the last run.
 
 ## Best games to bring in (fresh, by price)
 
