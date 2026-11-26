@@ -1,4 +1,4 @@
-# Valley Lotto report — 2026-11-25T14:05:54Z
+# Valley Lotto report — 2026-11-26T00:08:00Z
 
 ## ✅ No new alerts
 
@@ -21,6 +21,7 @@ Nothing ended and nothing crossed your low-prize threshold since the last run.
 | $10 | VIP Bonus Cash | 1791 | 1:3.36 | 1.09 | 61% |
 | $10 | North Pole Payout Second-Chance Eligible | 1810 | 1:3.38 | 1.00 | 88% |
 | $10 | Ruby Rich3s | 1786 | 1:3.45 | 0.83 | 64% |
+| $5 | What’s Under the Tree Second-Chance Eligible | 1811 | 1:3.65 | 1.02 | 90% |
 | $5 | Crossword Deluxe | 1793 | 1:3.86 | 1.13 | 66% |
 | $5 | THE WIZARD OF OZ™ YELLOW BRICK ROAD | 1799 | 1:3.92 | 0.94 | 64% |
 | $3 | Lights, Camera, Crossword | 1788 | 1:3.57 | 0.76 | 66% |
