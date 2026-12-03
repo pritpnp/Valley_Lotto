@@ -1,18 +1,1 @@
-[
-  {
-    "kind": "low_prizes",
-    "game_number": "1774",
-    "name": "$500 Blowout",
-    "severity": "info",
-    "message": "A game is running low \u2014 consider swapping it for a fresh game: #1774 $500 Blowout (only 40% of top prizes left (22580/57000)).",
-    "owned": false,
-    "details": {
-      "reasons": [
-        "only 40% of top prizes left (22580/57000)"
-      ],
-      "top_prizes_remaining": 22580,
-      "top_prizes_total": 57000,
-      "top_prize_value": "$500"
-    }
-  }
-]
+[]

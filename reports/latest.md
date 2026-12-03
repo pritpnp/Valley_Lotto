@@ -1,8 +1,8 @@
-# Valley Lotto report — 2026-12-02T13:44:45Z
+# Valley Lotto report — 2026-12-03T17:59:19Z
 
-## ⚠️ 1 new alert(s)
+## ✅ No new alerts
 
-- 🔵 A game is running low — consider swapping it for a fresh game: #1774 $500 Blowout (only 40% of top prizes left (22580/57000)).
+Nothing ended and nothing crossed your low-prize threshold since the last run.
 
 ## Best games to bring in (fresh, by price)
 
