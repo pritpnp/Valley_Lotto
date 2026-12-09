@@ -1,8 +1,8 @@
-# Valley Lotto report — 2026-12-09T01:45:30Z
+# Valley Lotto report — 2026-12-09T17:46:39Z
 
-## ⚠️ 1 new alert(s)
+## ✅ No new alerts
 
-- 🔵 A game is running low — consider swapping it for a fresh game: #1735 Six Figures (only 20% of top prizes left (1/5); 1 top prize(s) remaining).
+Nothing ended and nothing crossed your low-prize threshold since the last run.
 
 ## Best games to bring in (fresh, by price)
 
