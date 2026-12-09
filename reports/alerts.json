@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "kind": "low_prizes",
+    "game_number": "1735",
+    "name": "Six Figures",
+    "severity": "info",
+    "message": "A game is running low \u2014 consider swapping it for a fresh game: #1735 Six Figures (only 20% of top prizes left (1/5); 1 top prize(s) remaining).",
+    "owned": false,
+    "details": {
+      "reasons": [
+        "only 20% of top prizes left (1/5)",
+        "1 top prize(s) remaining"
+      ],
+      "top_prizes_remaining": 1,
+      "top_prizes_total": 5,
+      "top_prize_value": "$600,000"
+    }
+  }
+]
