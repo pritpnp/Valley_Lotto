@@ -1,4 +1,4 @@
-# Valley Lotto report — 2026-12-09T17:46:39Z
+# Valley Lotto report — 2026-12-10T19:27:22Z
 
 ## ✅ No new alerts
 
@@ -25,6 +25,7 @@ Nothing ended and nothing crossed your low-prize threshold since the last run.
 | $5 | Crossword Deluxe | 1793 | 1:3.86 | 1.02 | 61% |
 | $3 | Lights, Camera, Crossword | 1788 | 1:3.57 | 0.80 | 62% |
 | $3 | Jingle All the Way Second-Chance Eligible | 1812 | 1:3.69 | 1.38 | 73% |
+| $2 | Minty Multiplier Second-Chance Eligible | 1813 | 1:3.47 | 1.15 | 72% |
 | $1 | THE WIZARD OF OZ™ GLINDA THE GOOD WITCH | 1801 | 1:4.13 | 0.70 | 71% |
 | $1 | Bright Buck$ | 1795 | 1:4.25 | 0.82 | 65% |
 | $1 | Cash Grab | 1806 | 1:4.26 | 1.00 | 76% |
