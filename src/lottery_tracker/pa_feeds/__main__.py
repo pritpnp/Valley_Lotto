@@ -44,11 +44,12 @@ from . import draws as draws_
 from . import orders as orders_
 from . import store
 
-FEED_URL = "https://www.palottery.pa.gov/game-number-feed.aspx"
+# PA's numbers, from its site's own data: the XML feed (game-number-feed.aspx)
+# went with PA's new site on Dec 14 2026 and answers 404 (see draws.read_api).
+FEED_URL = "https://www.palottery.pa.gov/api/v1/lottery/drawings/latest"
 OLD_SCRAPER_URL = ("https://raw.githubusercontent.com/pritpnp/powerball-megamillion/"
                    "main/lottery.json")
-RETAILERS_URL = ("https://www.palottery.pa.gov/About-PA-Lottery/For-Retailers/"
-                 "Current-Retailers.aspx")
+RETAILERS_URL = "https://www.palottery.pa.gov/for-retailers/current-retailers"
 STATE_PATH = Path(__file__).resolve().parents[3] / "data" / "state.json"
 
 NO_DATABASE = ("Nothing saved: the database link has to be added as a GitHub secret "
@@ -210,7 +211,7 @@ def numbers(session, now: datetime) -> None:
     pa_ok = False      # PA's feed gave both Powerball and Mega Millions this time
 
     try:
-        reading = draws_.read_feed(download(FEED_URL))
+        reading = draws_.read_api(download(FEED_URL))
     except (FetchError, draws_.FeedError) as e:
         # Something that isn't the feed at all (a busy page, a robot check) is
         # treated like no answer: PA's site gives one now and then, and each
@@ -365,7 +366,7 @@ def _show(d: draws_.Draw) -> str:
 
 def dry_run(what: str) -> int:
     if what in ("numbers", "all"):
-        for label, url, read in (("PA's number feed", FEED_URL, draws_.read_feed),
+        for label, url, read in (("PA's number feed", FEED_URL, draws_.read_api),
                                  ("Old scraper", OLD_SCRAPER_URL, draws_.read_old_scraper)):
             try:
                 reading = read(download(url))

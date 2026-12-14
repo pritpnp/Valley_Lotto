@@ -21,7 +21,7 @@ from lottery_tracker.web.app import create_app
 from lottery_tracker.web.models import DrawCheckRow, DrawResultRow, FeedSettingRow
 
 PA = Path(__file__).parent / "fixtures" / "pa"
-FEED = (PA / "game-number-feed_2026-10-28.xml").read_bytes()
+FEED = (PA / "lottery-drawings-latest_2026-10-28.json").read_bytes()   # PA's numbers, as its site gives them
 OLD = (PA / "old-scraper-lottery_2026-10-28.json").read_bytes()
 T0 = datetime(2026, 10, 29, 0, 10, tzinfo=timezone.utc)
 
@@ -397,7 +397,7 @@ def test_the_app_reads_pa_without_the_pdf_reader(tmp_path):
     ])
     src = Path(__file__).resolve().parents[1] / "src"
     out = subprocess.run(
-        [sys.executable, "-c", code, str(PA / "game-number-feed_2026-10-28.xml"),
+        [sys.executable, "-c", code, str(PA / "lottery-drawings-latest_2026-10-28.json"),
          str(PA / "old-scraper-lottery_2026-10-28.json"), str(tmp_path / "r.db")],
         capture_output=True, text=True, timeout=120, env={**os.environ, "PYTHONPATH": str(src)})
     assert out.returncode == 0, out.stderr[-2000:]

@@ -442,3 +442,136 @@ def test_an_old_scraper_file_that_isnt_json_fails_loudly():
         draws.read_old_scraper("[1, 2]")
     reading = draws.read_old_scraper("{}")
     assert reading.draws == [] and len(reading.problems) == 2
+
+
+# --------------------------------------------------------------------------- #
+# PA's site data (/api/v1/lottery/drawings/latest), since PA dropped the XML
+# feed with its new site on Dec 14 2026.
+# --------------------------------------------------------------------------- #
+
+import json as _json
+
+API_DEC14 = (PA / "lottery-drawings-latest_2026-12-14.json").read_bytes()   # as fetched
+API_OCT28 = (PA / "lottery-drawings-latest_2026-10-28.json").read_bytes()   # FEED's draws
+
+
+def _api(change=None, body=API_DEC14) -> bytes:
+    entries = _json.loads(body)
+    if change:
+        change(entries)
+    return _json.dumps(entries).encode()
+
+
+def _entry(entries, alias):
+    return next(e for e in entries if e["game"]["alias"] == alias)
+
+
+def test_the_site_data_gives_the_same_draws_as_the_old_feed():
+    # The draws saved from PA's feed carry on: same ids, same names, numbers
+    # written the same way ("05", but "7" on the PICK games), the same extras,
+    # jackpots, cash values and next draw dates, in the same order.
+    old, new = draws.read_feed(FEED), draws.read_api(API_OCT28)
+    assert new.complete and new.problems == [] and new.order == old.order
+    fields = ("game_id", "title", "draw_date", "numbers", "extras", "jackpot_date",
+              "jackpot_text", "jackpot_amount", "cash_value_text", "cash_value_amount")
+    assert [[getattr(d, f) for f in fields] for d in new.draws] == \
+           [[getattr(d, f) for f in fields] for d in old.draws]
+
+
+def test_the_site_data_as_pa_gave_it_on_dec_14():
+    reading = draws.read_api(API_DEC14)
+    assert reading.complete and reading.problems == [] and len(reading.draws) == 16
+    by = {d.game_id: d for d in reading.draws}
+    pick2 = by["31"]
+    assert (pick2.title, pick2.draw_date, pick2.numbers) == ("PICK 2 (Day)", "2026-12-14", ["0", "2"])
+    assert pick2.extras == [{"code": "WB", "label": "Wild Ball", "value": "9"}]
+    assert pick2.jackpot_date is None and pick2.jackpot_text is None
+    pb = by["12"]
+    assert pb.numbers == ["19", "33", "51", "54", "55"] and pb.extra("PB") == "25" and pb.extra("PP") == "02"
+    assert (pb.jackpot_text, pb.jackpot_amount) == ("$29,000,000", 29000000.0)
+    assert (pb.cash_value_text, pb.jackpot_date) == ("$12,400,000", "2026-12-14")
+    mm = by["15"]
+    assert mm.extra("MB") == "01" and mm.jackpot_text == "$60,000,000" and mm.cash_value_text == "$25,400,000"
+    assert by["36"].jackpot_text is None and by["36"].cash_value_text == "$10,000,000"   # Double Play
+    mfl = by["37"]
+    assert mfl.extra("Mill Ball") == "05" and mfl.jackpot_text == "$1,000,000 A Year For Life"
+    assert mfl.jackpot_amount is None                       # not a plain amount
+    assert by["8"].jackpot_text == "$300,000" and by["8"].cash_value_text is None    # Cash 5
+    assert by["38"].numbers == ["08", "13", "14", "15", "18", "25", "27", "32"]      # Xs & Os
+    assert by["38"].jackpot_date == "2026-12-20"
+    assert reading.order[:2] == ["31", "27"] and reading.order[-1] == "38"
+
+
+@pytest.mark.parametrize("alias,change,why", [
+    ("powerball", {"bonus": "25"}, "bonus ball"),
+    ("powerball", {"bonus": 27}, "bonus ball"),                 # Powerball runs 1 to 26
+    ("powerball", {"multiplier": 7}, "multiplier ball"),        # Power Play is 2, 3, 4, 5 or 10
+    ("cash5", {"mainNumbers": [6, 7, 18, 25]}, "winning numbers"),
+    ("cash5", {"mainNumbers": [6, 7, 18, 25, 44]}, "winning numbers"),   # Cash 5 runs 1 to 43
+    ("cash5", {"mainNumbers": [6, 7, 18, 25, True]}, "winning numbers"),
+    ("pick3day", {"wildBall": 10}, "Wild Ball"),
+    ("pick3day", {"date": "12/14/2026"}, "draw date"),
+    ("pick3day", {"date": "2026-02-30"}, "draw date"),
+])
+def test_a_value_that_isnt_exactly_right_leaves_that_game_out(alias, change, why):
+    reading = draws.read_api(_api(lambda e: _entry(e, alias)["latestDrawing"].update(change)))
+    assert not reading.complete and len(reading.draws) == 15
+    assert len(reading.problems) == 1 and why in reading.problems[0]
+    assert reading.problems[0].endswith("left out.")
+    with pytest.raises(FeedError):
+        draws.parse_api(_api(lambda e: _entry(e, alias)["latestDrawing"].update(change)))
+
+
+def test_a_next_draw_date_that_doesnt_fit_is_left_out_but_the_numbers_kept():
+    def far(e):
+        _entry(e, "cash5")["latestDrawing"]["jackpot"]["nextJackpotDate"] = "2027-01-30"
+    reading = draws.read_api(_api(far))
+    cash5 = next(d for d in reading.draws if d.game_id == "8")
+    assert cash5.jackpot_date is None and cash5.numbers and not reading.complete
+    assert "isn't within a week" in reading.problems[0]
+
+
+def test_a_next_draw_date_on_the_draw_day_is_not_news():
+    def same(e):
+        _entry(e, "cash5")["latestDrawing"]["jackpot"]["nextJackpotDate"] = "2026-12-13"
+    reading = draws.read_api(_api(same))
+    assert reading.complete and reading.problems == []
+    assert next(d for d in reading.draws if d.game_id == "8").jackpot_date is None
+
+
+def test_a_new_extra_ball_label_is_kept_and_noted():
+    def life(e):
+        _entry(e, "millionaireforlife")["game"]["bonus"]["abbreviation"] = "Life Ball"
+    reading = draws.read_api(_api(life))
+    assert reading.complete and len(reading.draws) == 16
+    assert next(d for d in reading.draws if d.game_id == "37").extra("Life Ball") == "05"
+    assert reading.problems == ["Millionaire for Life: a new kind of extra ball, Life Ball. "
+                                "It's shown as “Life Ball” until it's given a name."]
+
+
+def test_a_game_pa_adds_goes_by_its_name_and_a_game_pa_closes_is_dropped():
+    def change(e):
+        new = _json.loads(_json.dumps(_entry(e, "cash5")))
+        new["game"].update(alias="cash7", displayName="Cash 7")
+        e.append(new)
+        _entry(e, "match6")["game"]["closed"] = True
+    reading = draws.read_api(_api(change))
+    ids = [d.game_id for d in reading.draws]
+    assert "cash7" in ids and "11" not in ids and reading.complete
+    assert next(d for d in reading.draws if d.game_id == "cash7").title == "Cash 7"
+
+
+def test_a_game_listed_twice_is_left_out():
+    reading = draws.read_api(_api(lambda e: e.append(_json.loads(_json.dumps(_entry(e, "cash5"))))))
+    assert "8" not in [d.game_id for d in reading.draws] and not reading.complete
+
+
+@pytest.mark.parametrize("body,said", [
+    (b"<html><body>We'll be right back</body></html>", "starts with <html>"),
+    (b'{"games": []}', "isn't a list of games"),
+    (b"[]", "no games"),
+    (b"", "starts with"),
+])
+def test_something_that_isnt_the_data_is_refused_whole(body, said):
+    with pytest.raises(FeedError, match=said):
+        draws.read_api(body)
