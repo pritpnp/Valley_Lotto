@@ -3,11 +3,16 @@
 Two things Pennsylvania publishes, read on a schedule, saved in the store's
 Supabase database, and used by the app and the store TVs.
 
-* **Winning numbers**: `https://www.palottery.pa.gov/game-number-feed.aspx`
-  (XML, every draw game). Shown on the store TVs (AbleSign signage, 1920×1080
-  landscape) from a page hosted on Netlify.
+* **Winning numbers**: `https://www.palottery.pa.gov/api/v1/lottery/drawings/latest`
+  (JSON, the latest drawing of every draw game: the data PA's own site shows its
+  numbers from). Shown on the store TVs (AbleSign signage, 1920×1080 landscape)
+  from a page hosted on Netlify. Until PA's new site went up on Dec 14 2026 this
+  was the XML feed `game-number-feed.aspx`, which now answers 404; the reader
+  (`draws.read_api`) gives exactly the draws the feed did (same game ids, names,
+  "05"/"7" numbers, jackpots and cash values), so nothing saved before changes.
+  The XML reader (`draws.read_feed`) is kept in case PA brings the feed back.
 * **Scratch-offs available for ordering**: a PDF linked from
-  `https://www.palottery.pa.gov/About-PA-Lottery/For-Retailers/Current-Retailers.aspx`
+  `https://www.palottery.pa.gov/for-retailers/current-retailers`
   as "Scratch-Offs Available for Ordering". The link changes every week. Saved
   once per "As of" date. Used by the app: real tickets-per-pack, only suggest
   games you can order, flag carried games PA no longer ships, Telegram when the
@@ -19,7 +24,7 @@ run side by side; every draw is compared; after 14 days of exact matches the
 TVs switch to PA's feed for those two games and the old scraper turns itself off.
 
 Real samples of all three inputs are in `tests/fixtures/pa/` (fetched
-2026-10-28). The sandbox can't reach palottery.pa.gov; GitHub Actions can.
+2026-10-28; PA's site data also as fetched 2026-12-14).
 
 ## Rules that apply everywhere (same as the rest of this repo)
 

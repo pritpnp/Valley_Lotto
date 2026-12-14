@@ -1,6 +1,8 @@
-"""Read the draw-game winning numbers: PA's own feed, and the old scraper's file.
+"""Read the draw-game winning numbers: PA's own data, and the old scraper's file.
 
-PA's feed (``game-number-feed.aspx``) is one small XML document with the latest
+PA's numbers come from its site's data since its new site of Dec 14 2026 (see
+:func:`read_api`). Before that, PA's feed (``game-number-feed.aspx``, kept here
+in case it comes back) was one small XML document with the latest
 draw of every draw game, in the order PA lists them::
 
     <game id="12"><title>Powerball</title><drawdate>10/26/2026</drawdate>
@@ -342,6 +344,212 @@ def parse_feed(xml_text: str | bytes) -> list[Draw]:
     and reports the rest.) A new extra-ball label is not an error: it's kept.
     """
     reading = read_feed(xml_text)
+    if not reading.complete:
+        raise FeedError("PA's number feed: " + " ".join(reading.problems))
+    return reading.draws
+
+
+# --------------------------------------------------------------------------- #
+# PA's site data (since PA's new site, Dec 14 2026)
+# --------------------------------------------------------------------------- #
+
+# PA's new site dropped the XML feed (it answers 404) and shows its numbers from
+# its own data instead: ``/api/v1/lottery/drawings/latest``, a JSON list with
+# the latest drawing of every game. Each game keeps the id PA's feed gave it, so
+# the draws saved before carry on, and so do the TVs' games.json and the
+# Powerball/Mega Millions comparison. A game PA adds later goes by its name in
+# PA's data (its "alias").
+API_GAMES = {
+    "pick2day": ("31", "PICK 2 (Day)"), "pick2evening": ("27", "PICK 2 (Evening)"),
+    "pick3day": ("32", "PICK 3 (Day)"), "pick3evening": ("28", "PICK 3 (Evening)"),
+    "pick4day": ("33", "PICK 4 (Day)"), "pick4evening": ("29", "PICK 4 (Evening)"),
+    "pick5day": ("34", "PICK 5 (Day)"), "pick5evening": ("30", "PICK 5 (Evening)"),
+    "treasurehunt": ("7", "Treasure Hunt"), "cash5": ("8", "Cash 5"),
+    "match6": ("11", "Match 6"), "powerball": (POWERBALL, "Powerball"),
+    "megamillions": (MEGA_MILLIONS, "Mega Millions"),
+    "millionaireforlife": ("37", "Millionaire for Life"),
+    "powerballdoubleplay": ("36", "Powerball Double Play"),
+    "powerballxo": ("38", "Powerball Xs & Os"),
+}
+
+
+def _whole(n) -> bool:
+    return isinstance(n, int) and not isinstance(n, bool)
+
+
+def _iso_date(text) -> str | None:
+    """``"2026-12-14"`` -> itself, when it's a real date; anything else -> None."""
+    if not isinstance(text, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", text):
+        return None
+    try:
+        return date.fromisoformat(text).isoformat()
+    except ValueError:
+        return None
+
+
+def _money_text(text) -> str | None:
+    return " ".join(text.split()) if isinstance(text, str) and text.strip() else None
+
+
+def _top_prize(game: dict) -> str | None:
+    """The top row of the game's prize table (Millionaire for Life: "$1,000,000
+    A Year For Life"), which is what PA's feed gave as its jackpot."""
+    for section in game.get("payoutSections") or []:
+        for row in (section or {}).get("rows") or []:
+            return _money_text((row or {}).get("amountDefault"))
+    return None
+
+
+def _first_tag(text: str) -> str:
+    m = re.match(r"\s*<\s*([A-Za-z!][\w:-]*)", text)
+    return f"<{m.group(1)}>" if m else repr(text.strip()[:12])
+
+
+def _api_draw(entry, position: int) -> tuple[Draw | None, list[str], str | None]:
+    """One entry of PA's data -> its draw (None when it's left out), the notes
+    on it, and its game id."""
+    game = entry.get("game") if isinstance(entry, dict) else None
+    alias = game.get("alias") if isinstance(game, dict) else None
+    if not isinstance(alias, str) or not alias.strip():
+        return None, [f"entry {position + 1}: it has no game name; left out."], None
+    game_id, title = API_GAMES.get(alias, (alias, game.get("displayName") or alias))
+    if not isinstance(title, str) or not title.strip():
+        title = alias
+    if game.get("closed") is True:
+        return None, [], None                   # a game PA no longer draws
+    drawing = entry.get("latestDrawing")
+    if not isinstance(drawing, dict):
+        return None, [f"{title}: it has no drawing; left out."], game_id
+    draw_date = _iso_date(drawing.get("date"))
+    if draw_date is None:
+        return None, [f"{title}: can't read the draw date “{drawing.get('date')}”; left out."], game_id
+
+    spec = game.get("mainNumbers") if isinstance(game.get("mainNumbers"), dict) else {}
+    lo, hi, count = spec.get("min"), spec.get("max"), spec.get("count")
+    main = drawing.get("mainNumbers")
+    if not (_whole(lo) and _whole(hi) and _whole(count) and isinstance(main, list)
+            and len(main) == count and main and all(_whole(n) and lo <= n <= hi for n in main)):
+        return None, [f"{title}: can't read the winning numbers “{main}”; left out."], game_id
+    # As PA's feed wrote them: two digits ("05") but on the PICK games ("7").
+    width = 2 if hi >= 10 else 1
+
+    def shown(n) -> str:
+        return f"{n:0{width}d}"
+
+    extras: list[dict] = []
+    notes: list[str] = []
+    for key in ("bonus", "multiplier"):
+        value, ball = drawing.get(key), game.get(key)
+        if value is None:
+            continue
+        code = ball.get("abbreviation") if isinstance(ball, dict) else None
+        allowed = (ball.get("options") if key == "multiplier" else None) if isinstance(ball, dict) else None
+        if not isinstance(code, str) or not code.strip() or not _whole(value) or value < 0 or (
+                allowed and value not in allowed) or (
+                key == "bonus" and _whole(ball.get("max")) and not
+                (ball.get("min", 0) <= value <= ball["max"])):
+            return None, [f"{title}: can't read its {key} ball “{value}”; left out."], game_id
+        code = code.strip()
+        if code not in EXTRA_NAMES:
+            # The label is what's new, so it's written outside the quotes, as
+            # with PA's feed: one note however its value changes.
+            notes.append(f"{title}: a new kind of extra ball, {code}. "
+                         f"It's shown as “{code}” until it's given a name.")
+        extras.append({"code": code, "label": EXTRA_NAMES.get(code, code), "value": shown(value)})
+    wild = drawing.get("wildBall")
+    if wild is not None:
+        if not _whole(wild) or not 0 <= wild <= 9:
+            return None, [f"{title}: can't read its Wild Ball “{wild}”; left out."], game_id
+        extras.append({"code": "WB", "label": EXTRA_NAMES["WB"], "value": shown(wild)})
+
+    # The jackpot, placed as PA's feed placed it: the annuity jackpot with the
+    # cash value beside it (Powerball, Mega Millions); the one amount PA gives
+    # (Cash 5, Match 6...); Double Play's top prize as its cash value; and
+    # Millionaire for Life's "$1,000,000 A Year For Life".
+    jackpot = drawing.get("jackpot") if isinstance(drawing.get("jackpot"), dict) else {}
+    value, annuity = _money_text(jackpot.get("value")), _money_text(jackpot.get("annuity"))
+    shape = (game.get("jackpot") or {}).get("shape") if isinstance(game.get("jackpot"), dict) else None
+    jackpot_text = cash_text = None
+    if annuity:
+        jackpot_text, cash_text = annuity, value
+    elif shape == "topPrize":
+        if value:
+            cash_text = value
+        else:
+            jackpot_text = _top_prize(game)
+    else:
+        jackpot_text = value
+
+    jackpot_date = None
+    raw_next = jackpot.get("nextJackpotDate")
+    if raw_next is not None:
+        jackpot_date = _iso_date(raw_next)
+        if jackpot_date is None:
+            notes.append(f"{title}: can't read the next draw date “{raw_next}”; left out.")
+        elif jackpot_date == draw_date:
+            jackpot_date = None                 # not moved on yet (see read_feed)
+        elif not next_draw_fits(draw_date, jackpot_date):
+            notes.append(f"{title}: the next draw date “{raw_next}” isn't within a week "
+                         f"after the draw date “{drawing.get('date')}”; left out.")
+            jackpot_date = None
+    raw = json.dumps({"game": alias, "latestDrawing": drawing}, sort_keys=True,
+                     separators=(",", ":"))
+    return Draw(
+        game_id=game_id, title=title, draw_date=draw_date,
+        numbers=[shown(n) for n in main], extras=extras,
+        jackpot_date=jackpot_date,
+        jackpot_text=jackpot_text, jackpot_amount=money_amount(jackpot_text),
+        cash_value_text=cash_text, cash_value_amount=money_amount(cash_text),
+        raw=raw, position=position, source=PA_FEED,
+    ), notes, game_id
+
+
+def read_api(body: str | bytes) -> Reading:
+    """Every game in PA's site data (``/api/v1/lottery/drawings/latest``) that
+    reads exactly, in PA's order, read into the same :class:`Draw` as PA's feed
+    was, plus a note for each game or value left out and each new extra-ball
+    label. Same rules as :func:`read_feed`: nothing is guessed.
+
+    Raises :class:`FeedError` when the document itself can't be read (not JSON,
+    not a list of games, or no games at all).
+    """
+    text = body.decode("utf-8", "replace") if isinstance(body, bytes) else body
+    text = text.lstrip("﻿")
+    try:
+        entries = json.loads(text)
+    except ValueError as e:
+        raise FeedError(f"PA's number feed isn't readable any more: it starts with "
+                        f"{_first_tag(text)}, not a list of games.") from e
+    if not isinstance(entries, list):
+        raise FeedError("PA's number feed changed shape: it isn't a list of games.")
+    if not entries:
+        raise FeedError("PA's number feed has no games in it.")
+    draws: list[Draw] = []
+    problems: list[str] = []
+    complete = True
+    order: list[str] = []
+    for position, entry in enumerate(entries):
+        d, notes, game_id = _api_draw(entry, position)
+        if game_id and game_id not in order:
+            order.append(game_id)
+        for note in notes:
+            problems.append(note)
+            if note.endswith("left out."):
+                complete = False
+        if d is not None:
+            draws.append(d)
+    ids = [d.game_id for d in draws]
+    dupes = sorted({i for i in ids if ids.count(i) > 1})
+    if dupes:
+        problems.append(f"game {', '.join(dupes)} is listed twice; left out.")
+        draws = [d for d in draws if d.game_id not in dupes]
+        complete = False
+    return Reading(draws, problems, complete, order)
+
+
+def parse_api(body: str | bytes) -> list[Draw]:
+    """Like :func:`parse_feed`, for PA's site data: strict."""
+    reading = read_api(body)
     if not reading.complete:
         raise FeedError("PA's number feed: " + " ".join(reading.problems))
     return reading.draws

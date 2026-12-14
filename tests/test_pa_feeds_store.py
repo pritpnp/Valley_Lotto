@@ -17,12 +17,39 @@ from lottery_tracker.pa_feeds.draws import Draw
 from lottery_tracker.web.models import DrawCheckRow, DrawResultRow
 
 PA = Path(__file__).parent / "fixtures" / "pa"
-FEED = (PA / "game-number-feed_2026-10-28.xml").read_bytes()
+FEED = (PA / "game-number-feed_2026-10-28.xml").read_bytes()      # PA's old XML feed
+# The same draws as PA's new site gives them (/api/v1/lottery/drawings/latest),
+# which is what the job reads since PA dropped the XML feed.
+API = (PA / "lottery-drawings-latest_2026-10-28.json").read_bytes()
 OLD = (PA / "old-scraper-lottery_2026-10-28.json").read_bytes()
 PAGE = (PA / "Current-Retailers_2026-10-28.html").read_bytes()
 PDF = (PA / "Scratch-Offs_Order_10-26-26.pdf").read_bytes()
 PDF_URL = ("https://www.palottery.pa.gov/PaLotteryWebSite/media/Retailer-Documents/"
            "Retailer-Tools/Scratch-Offs_Order/Scratch-Offs_Order_10-26-26.pdf")
+
+
+
+def api_edit(change) -> bytes:
+    """API with ``change(entries)`` applied to its list of games."""
+    entries = json.loads(API)
+    change(entries)
+    return json.dumps(entries).encode()
+
+
+def _game(entries, alias):
+    return next(e for e in entries if e["game"]["alias"] == alias)
+
+
+def api_with(alias, **drawing) -> bytes:
+    """API with one game's latest drawing changed, e.g. a Powerball ball PA
+    sends as text: ``api_with("powerball", bonus="01")``."""
+    return api_edit(lambda entries: _game(entries, alias)["latestDrawing"].update(drawing))
+
+
+def api_ball(alias, code) -> bytes:
+    """API with one game's bonus ball under a new label."""
+    return api_edit(lambda entries: _game(entries, alias)["game"]["bonus"].update(abbreviation=code))
+
 
 T0 = datetime(2026, 10, 29, 0, 10, tzinfo=timezone.utc)
 # Powerball's draw of Wed Oct 28 has Sat Oct 31 as its next draw, not Oct 28.
@@ -1350,7 +1377,7 @@ def test_a_mismatch_lost_to_a_telegram_outage_is_told_on_the_next_run_once(monke
 
 
 def everything(monkeypatch, **override):
-    pages = {job.FEED_URL: FEED, job.OLD_SCRAPER_URL: OLD,
+    pages = {job.FEED_URL: API, job.OLD_SCRAPER_URL: OLD,
              job.RETAILERS_URL: PAGE, PDF_URL: PDF}
     pages.update(override)
     return Web(monkeypatch, pages)
@@ -1394,7 +1421,7 @@ def test_a_page_that_isnt_the_feed_is_reported_once_after_an_hour_then_fixed(mon
     assert len(sent) == 1
     assert "Can't read PA's number feed" in sent[0] and "starts with &lt;html&gt;" in sent[0]
     assert "The TVs keep showing the last numbers read" in sent[0]
-    web.pages[job.FEED_URL] = FEED
+    web.pages[job.FEED_URL] = API
     assert job.run(["numbers"], now=T0 + timedelta(minutes=90)) == 0
     assert sent[1] == store.FIXED["numbers_fetch"]
 
@@ -1403,14 +1430,14 @@ def test_a_page_that_comes_and_goes_is_not_a_message_every_ten_minutes(monkeypat
     monkeypatch.setenv("DATABASE_URL", f"sqlite:///{tmp_path / 'job.db'}")
     web = everything(monkeypatch)
     for n in range(24):                         # four hours; every other run isn't the feed
-        web.pages[job.FEED_URL] = FEED if n % 2 else b"<html>Checking your browser...</html>"
+        web.pages[job.FEED_URL] = API if n % 2 else b"<html>Checking your browser...</html>"
         assert job.run(["numbers"], now=T0 + timedelta(minutes=10 * n)) == 0
     assert sent == []
 
 
 def test_one_unreadable_game_is_reported_and_the_rest_saved(monkeypatch, tmp_path, sent):
     monkeypatch.setenv("DATABASE_URL", f"sqlite:///{tmp_path / 'job.db'}")
-    everything(monkeypatch, **{job.FEED_URL: FEED.replace(b"PB: 01 PP: 03", b"PB 01 PP: 03")})
+    everything(monkeypatch, **{job.FEED_URL: api_with("powerball", bonus="01")})
     job.run(["numbers"], now=T0)
     job.run(["numbers"], now=T0 + timedelta(minutes=10))
     assert len(sent) == 1 and "Powerball" in sent[0] and "left out" in sent[0]
@@ -1422,50 +1449,49 @@ def test_one_unreadable_game_is_reported_and_the_rest_saved(monkeypatch, tmp_pat
 
 def test_an_unknown_extras_label_is_reported_once(monkeypatch, tmp_path, sent):
     monkeypatch.setenv("DATABASE_URL", f"sqlite:///{tmp_path / 'job.db'}")
-    everything(monkeypatch, **{job.FEED_URL: FEED.replace(b"Mill Ball: 03", b"Life Ball: 03")})
+    everything(monkeypatch, **{job.FEED_URL: api_ball("millionaireforlife", "Life Ball")})
     for minutes in (0, 10, 20):
         job.run(["numbers"], now=T0 + timedelta(minutes=minutes))
     assert len(sent) == 1 and "Life Ball" in sent[0]
 
 
-def _pick2_day(feed, numbers, drawdate):
-    return feed.replace(b"<title>PICK 2 (Day)</title><drawdate>10/28/2026</drawdate>"
-                        b"<numbers>7 3 WB: 7</numbers>",
-                        b"<title>PICK 2 (Day)</title><drawdate>" + drawdate +
-                        b"</drawdate><numbers>" + numbers + b"</numbers>")
-
-
 def test_a_lasting_format_change_is_reported_once_not_at_every_new_draw(monkeypatch, tmp_path,
                                                                         sent):
-    # PA starts writing the Wild Ball as "WB 7" instead of "WB: 7". The note
-    # quotes the numbers and dates it couldn't read, which change at every
-    # draw, but it's still the one problem: one message, then "fixed".
+    # PA starts sending the Wild Ball as text ("7") instead of a number. The
+    # note quotes the value it couldn't read, which changes at every draw, but
+    # it's still the one problem: one message, then "fixed".
     monkeypatch.setenv("DATABASE_URL", f"sqlite:///{tmp_path / 'job.db'}")
     web = everything(monkeypatch)
-    days = [(b"7 3 WB 7", b"10/28/2026"), (b"4 4 WB 6", b"10/29/2026"),
-            (b"0 9 WB 2", b"10/30/2026"), (b"1 1 WB 13", b"10/31/2026")]
-    for n, (numbers, drawdate) in enumerate(days):
-        web.pages[job.FEED_URL] = _pick2_day(FEED, numbers, drawdate)
+    days = [([7, 3], "7", "2026-10-28"), ([4, 4], "6", "2026-10-29"),
+            ([0, 9], "2", "2026-10-30"), ([1, 1], "13", "2026-10-31")]
+    for n, (numbers, wild, drawdate) in enumerate(days):
+        web.pages[job.FEED_URL] = api_with("pick2day", mainNumbers=numbers, wildBall=wild,
+                                           date=drawdate)
         assert job.run(["numbers"], now=T0 + timedelta(days=n)) == 0
         assert job.run(["numbers"], now=T0 + timedelta(days=n, minutes=10)) == 0
-    web.pages[job.FEED_URL] = FEED
+    web.pages[job.FEED_URL] = API
     assert job.run(["numbers"], now=T0 + timedelta(days=5)) == 0
     # (The old scraper's file never changes here, so it's also reported quiet.)
     about_the_feed = [m for m in sent if "PA's number feed" in m]
     assert len(about_the_feed) == 2
     first = about_the_feed[0]
-    assert "PICK 2 (Day)" in first and "WB 7" in first and "left out" in first
+    assert "PICK 2 (Day)" in first and "Wild Ball" in first and "left out" in first
     assert about_the_feed[1] == store.FIXED["numbers_format"]
 
 
 def test_a_lasting_bad_date_in_every_game_is_reported_once(monkeypatch, tmp_path, sent):
     monkeypatch.setenv("DATABASE_URL", f"sqlite:///{tmp_path / 'job.db'}")
     web = everything(monkeypatch)
-    for n, when in enumerate((b"2026-10-28", b"2026-10-29", b"2026-10-30")):
-        web.pages[job.FEED_URL] = FEED.replace(b"<drawdate>10/28/2026</drawdate>",
-                                               b"<drawdate>" + when + b"</drawdate>")
+    def dated(when):
+        def change(entries):
+            for e in entries:
+                if e["latestDrawing"]["date"] == "2026-10-28":
+                    e["latestDrawing"]["date"] = when
+        return api_edit(change)
+    for n, when in enumerate(("10/28/2026", "10/29/2026", "10/30/2026")):
+        web.pages[job.FEED_URL] = dated(when)
         assert job.run(["numbers"], now=T0 + timedelta(days=n)) == 0
-    assert len(sent) == 1 and "2026-10-28" in sent[0]
+    assert len(sent) == 1 and "10/28/2026" in sent[0]
 
 
 def test_a_lasting_change_in_the_old_scrapers_file_is_reported_once(monkeypatch, tmp_path, sent):
@@ -1485,10 +1511,9 @@ def test_a_lasting_change_in_the_old_scrapers_file_is_reported_once(monkeypatch,
 
 def test_a_different_new_extra_ball_in_the_same_game_is_news(monkeypatch, tmp_path, sent):
     monkeypatch.setenv("DATABASE_URL", f"sqlite:///{tmp_path / 'job.db'}")
-    web = everything(monkeypatch, **{job.FEED_URL: FEED.replace(b"Mill Ball: 03",
-                                                                b"Life Ball: 03")})
+    web = everything(monkeypatch, **{job.FEED_URL: api_ball("millionaireforlife", "Life Ball")})
     job.run(["numbers"], now=T0)
-    web.pages[job.FEED_URL] = FEED.replace(b"Mill Ball: 03", b"Lucky Ball: 03")
+    web.pages[job.FEED_URL] = api_ball("millionaireforlife", "Lucky Ball")
     job.run(["numbers"], now=T0 + timedelta(minutes=10))
     job.run(["numbers"], now=T0 + timedelta(minutes=20))
     assert len(sent) == 2 and "Life Ball" in sent[0] and "Lucky Ball" in sent[1]
@@ -1505,7 +1530,7 @@ def test_pa_being_down_is_reported_only_after_an_hour(monkeypatch, tmp_path, sen
     job.run(["numbers"], now=T0 + timedelta(minutes=70))
     job.run(["numbers"], now=T0 + timedelta(minutes=80))
     assert len(sent) == 1 and "PA's number feed" in sent[0] and "ConnectTimeout" in sent[0]
-    web.pages[job.FEED_URL] = FEED
+    web.pages[job.FEED_URL] = API
     job.run(["numbers"], now=T0 + timedelta(minutes=90))
     assert sent[1] == store.FIXED["numbers_fetch"]
 
@@ -1566,7 +1591,7 @@ def test_after_the_switch_pa_failing_for_over_6_hours_says_turn_it_back_on(monke
     web.pages[job.FEED_URL] = {
         "down": requests.ConnectTimeout("slow"),
         "not the feed": b"<html>We'll be right back</html>",
-        "Powerball unreadable": FEED.replace(b"PB: 01 PP: 03", b"PB 01 PP: 03"),
+        "Powerball unreadable": api_with("powerball", bonus="01"),
     }[bad]
     first = T0 + timedelta(minutes=10)
     for minutes in (0, 60, 120, 240, 360):                          # 6 hours exactly: not yet
@@ -1577,7 +1602,7 @@ def test_after_the_switch_pa_failing_for_over_6_hours_says_turn_it_back_on(monke
     on = [m for m in sent if "back ON" in m]
     assert len(on) == 1
     assert "PA's number feed has been failing since Oct 28, 8:20 PM (over 6 hours)" in on[0]
-    web.pages[job.FEED_URL] = FEED
+    web.pages[job.FEED_URL] = API
     job.run(["numbers"], now=first + timedelta(minutes=390))
     assert sent[-1] == store.FIXED["old_on"]
 
@@ -1593,7 +1618,7 @@ def test_after_the_switch_a_short_pa_outage_says_nothing_about_the_old_scraper(m
     web.pages[job.FEED_URL] = requests.ConnectTimeout("slow")
     for minutes in range(10, 371, 30):                              # failing for 6 hours
         job.run(["numbers"], now=T0 + timedelta(minutes=minutes))
-    web.pages[job.FEED_URL] = FEED
+    web.pages[job.FEED_URL] = API
     job.run(["numbers"], now=T0 + timedelta(minutes=380))
     assert not any("back ON" in m or "fine again" in m for m in sent)
     assert any("Can't read PA's number feed" in m for m in sent)    # the outage itself was told
