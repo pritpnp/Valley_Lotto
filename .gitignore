@@ -4,6 +4,7 @@ __pycache__/
 venv/
 .env
 samples/*.html
+samples/*.json
 debug/
 .pytest_cache/
 *.egg-info/

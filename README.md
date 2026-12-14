@@ -11,21 +11,27 @@ Lottery lists and tells you when:
 3. **A game you carry quietly disappeared** from the active list (usually means
    it ended).
 
-It reads these official pages:
+It reads PA's own scratch-off data, the same its website's pages are drawn
+from (JSON at `https://www.palottery.pa.gov/api/v1/scratch-offs`). Until PA's
+new site of Dec 14 2026 these were the "print" pages (`Print-Scratch-Offs.aspx`),
+which answer 404 now.
 
-| Page | What it gives us |
-|------|------------------|
-| [`ActivePrint`](https://www.palottery.pa.gov/scratch-offs/Print-Scratch-Offs.aspx?gametype=ActivePrint) | the authoritative list of games still on sale |
-| [`Remaining`](https://www.palottery.pa.gov/scratch-offs/Print-Scratch-Offs.aspx?gametype=Remaining) | top-six prize values + **wins remaining** per game |
-| [`SalesEnded`](https://www.palottery.pa.gov/Scratch-Offs/Print-Scratch-Offs.aspx?gametype=SalesEnded) | games whose sales have stopped |
-| `View-Scratch-Off` (per game) | the **original** top-prize count ("offers N Top Prizes of $X") + overall odds, fetched once and cached |
+| PA's list | What it gives us |
+|-----------|------------------|
+| `/games` | the authoritative list of games still on sale |
+| `/games/prizes-remaining` | top-six prize values + **wins remaining** per game |
+| `/games/sales-ended` | games whose sales have stopped (with their prize counts too) |
+| `/games/{number}` (per game) | overall odds + the game's PA Bulletin notice (every prize printed), fetched once and cached |
 
-### Rule #1: the ActivePrint list decides alive vs. dead
+Each list comes 50 games a page; every page is read. A list that has moved (a
+404) fails the run loudly rather than warning quietly, and an answer that isn't
+PA's data fails it too: only a site that's down or slow is retried next run.
 
-A game is **alive only if it's on PA's
-[ActivePrint](https://www.palottery.pa.gov/Scratch-Offs/Print-Scratch-Offs.aspx?gametype=ActivePrint)
-list**. If it's not there, it's dead — full stop — regardless of what any other
-page shows. That check runs first.
+### Rule #1: the active list decides alive vs. dead
+
+A game is **alive only if it's on PA's list of games on sale** (`/games`). If
+it's not there, it's dead — full stop — regardless of what any other list shows.
+That check runs first.
 
 ### Data collected (twice a day, 30-day history)
 

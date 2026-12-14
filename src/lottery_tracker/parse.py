@@ -12,6 +12,7 @@ with the headers it actually saw, so the failure is obvious instead of silent.
 
 from __future__ import annotations
 
+import json
 import re
 
 from bs4 import BeautifulSoup
@@ -410,3 +411,103 @@ def parse_remaining(html: str) -> list[Game]:
         games.append(g)
 
     return games
+
+
+# --------------------------------------------------------------------------- #
+# PA's site data (since PA's new site, Dec 14 2026)
+# --------------------------------------------------------------------------- #
+# PA's new site shows its scratch-offs from its own data (fetch.API): a list of
+# games per view, each with its number, name, price, start and end dates and its
+# top six prizes with how many of each are left. Read into the same Games the
+# print pages gave, in the same formats ("07/2026" on sale, "11/22/2026" end of
+# sales, "$5,000" prizes), so the history saved before carries on.
+_API_DATE_RE = re.compile(r"(\d{4})-(\d{2})-(\d{2})(?:T[\d:.]+)?")
+_VIEWS = {"active": ("active", "remaining"), "remaining": ("active", "remaining"),
+          "ended": ("ended", "sales_ended")}
+
+
+def _api_date(text) -> tuple[int, int, int] | None:
+    m = _API_DATE_RE.fullmatch(text.strip()) if isinstance(text, str) else None
+    if not m:
+        return None
+    y, mo, d = (int(x) for x in m.groups())
+    return (y, mo, d) if 1 <= mo <= 12 and 1 <= d <= 31 else None
+
+
+def _api_tiers(prizes) -> list[dict]:
+    """PA's top prizes, top first: each prize with its own count left. A prize
+    that isn't a dollar amount ("VEHICLE") is kept by its name; PA's empty
+    placeholder rows ("0", none left) are dropped."""
+    rows = [p for p in prizes if isinstance(p, dict)] if isinstance(prizes, list) else []
+    tiers = []
+    for p in sorted(rows, key=lambda p: p.get("tier") if isinstance(p.get("tier"), int) else 99):
+        desc = _clean(str(p.get("desc") or ""))
+        left = p.get("remaining")
+        left = left if isinstance(left, int) and not isinstance(left, bool) else (
+            _to_int(left) if isinstance(left, str) else None)
+        if not desc or (desc == "0" and not left):
+            continue
+        tiers.append({"value": desc, "remaining": left})
+    return tiers
+
+
+def parse_api_list(text: str, *, view: str) -> list[Game]:
+    """One of PA's scratch-off lists (``fetch.fetch_list``) -> Games.
+
+    ``view`` is which list it is: "active" (on sale now), "remaining" (prize
+    counts) or "ended" (sales ended). Raises ``ParseError`` when it isn't a list
+    of games at all, so a change of shape fails loudly instead of quietly.
+    """
+    status, page = _VIEWS[view]
+    try:
+        items = json.loads(text)
+    except ValueError as e:
+        raise ParseError(f"PA's {view} scratch-offs aren't readable data any more; they "
+                         f"start {text.strip()[:40]!r}.") from e
+    if not isinstance(items, list):
+        raise ParseError(f"PA's {view} scratch-offs changed shape: not a list of games.")
+    games: list[Game] = []
+    for it in items:
+        if not isinstance(it, dict):
+            continue
+        num = _clean(str(it.get("gameNumber") or ""))
+        if not _GAMENO_RE.fullmatch(num):
+            continue                              # no game number: nothing to key it by
+        g = Game(game_number=num, status=status, source_pages=[page])
+        g.name = clean_name(str(it.get("gameName") or ""))
+        g.price = _to_price(str(it.get("ticketPrice") or ""))
+        start, end = _api_date(it.get("startDate")), _api_date(it.get("endDate"))
+        g.on_sale_date = f"{start[1]:02d}/{start[0]}" if start else None
+        g.sales_end_date = f"{end[1]:02d}/{end[2]:02d}/{end[0]}" if end else None
+        # Prize counts from the prizes-remaining list, and from the sales-ended
+        # one for an ended game that isn't on it (PA's print page of prizes
+        # remaining listed many more ended games than its new list does). Where
+        # a game is on both, the prizes-remaining list wins (merge_games).
+        if view in ("remaining", "ended"):
+            g.prize_tiers = _api_tiers(it.get("topPrizes"))
+            if g.prize_tiers:
+                g.top_prize_value = g.prize_tiers[0]["value"]
+                g.top_prizes_remaining = g.prize_tiers[0]["remaining"]
+        games.append(g)
+    return games
+
+
+def parse_game_api(text: str) -> dict:
+    """One game's data (``fetch.fetch_game``): PA's overall odds and its PA
+    Bulletin notice, as :func:`parse_detail` read them from the old game page."""
+    try:
+        data = json.loads(text)
+    except ValueError:
+        data = None
+    data = data if isinstance(data, dict) else {}
+    odds = data.get("odds")
+    odds = _clean(odds) if isinstance(odds, str) and re.fullmatch(r"\s*1:[\d.]+\s*", odds) else None
+    rules = data.get("rulesUrl")
+    bulletin = rules if isinstance(rules, str) and "pacodeandbulletin.gov" in rules else None
+    return {"top_prizes_original": None, "odds": odds, "bulletin_url": bulletin}
+
+
+def parse_game_page(text: str) -> dict:
+    """A game's own page as saved: PA's data (JSON) since its new site, or the
+    old detail page (HTML) before it."""
+    return parse_game_api(text) if text.lstrip().startswith("{") else parse_detail(text)
