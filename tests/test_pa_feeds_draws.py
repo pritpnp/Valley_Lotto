@@ -575,3 +575,46 @@ def test_a_game_listed_twice_is_left_out():
 def test_something_that_isnt_the_data_is_refused_whole(body, said):
     with pytest.raises(FeedError, match=said):
         draws.read_api(body)
+
+
+@pytest.mark.parametrize("change", [
+    lambda e: _entry(e, "powerball")["game"]["bonus"].update(min=None),       # no lower bound
+    lambda e: _entry(e, "powerball")["game"].update(mainNumbers=None),
+    lambda e: _entry(e, "powerball")["game"].update(jackpot="fullJackpot"),
+    lambda e: _entry(e, "powerball")["latestDrawing"].update(jackpot="$29,000,000"),
+    lambda e: _entry(e, "powerball")["game"]["multiplier"].update(options="2,3,4,5,10"),
+    lambda e: _entry(e, "powerball").update(game={"alias": ["powerball"]}),
+])
+def test_an_odd_value_never_stops_the_reading_of_the_other_games(change):
+    reading = draws.read_api(_api(change))
+    assert len(reading.draws) >= 15 and "8" in [d.game_id for d in reading.draws]
+
+
+def test_a_bonus_ball_with_no_lower_bound_is_still_checked_against_its_upper_one():
+    def no_min(e):
+        _entry(e, "powerball")["game"]["bonus"]["min"] = None
+    assert draws.read_api(_api(no_min)).complete
+    def no_min_too_high(e):
+        no_min(e)
+        _entry(e, "powerball")["latestDrawing"]["bonus"] = 27
+    reading = draws.read_api(_api(no_min_too_high))
+    assert "12" not in [d.game_id for d in reading.draws] and not reading.complete
+
+
+def test_an_empty_next_draw_date_is_no_next_date_as_in_the_feed():
+    def empty(e):
+        _entry(e, "cash5")["latestDrawing"]["jackpot"]["nextJackpotDate"] = ""
+    reading = draws.read_api(_api(empty))
+    assert reading.complete and reading.problems == []
+    assert next(d for d in reading.draws if d.game_id == "8").jackpot_date is None
+
+
+def test_a_new_game_with_a_long_name_still_fits_the_database():
+    def add(e):
+        for alias in ("powerballdoubleplayplus", "powerballdoubleplaybonus"):
+            new = _json.loads(_json.dumps(_entry(e, "cash5")))
+            new["game"].update(alias=alias, displayName=alias)
+            e.append(new)
+    ids = [d.game_id for d in draws.read_api(_api(add)).draws]
+    long_ids = [i for i in ids if i.startswith("powerballdo")]
+    assert len(long_ids) == 2 and len(set(long_ids)) == 2 and all(len(i) <= 16 for i in long_ids)
