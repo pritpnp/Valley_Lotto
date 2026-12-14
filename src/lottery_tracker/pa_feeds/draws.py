@@ -373,6 +373,16 @@ API_GAMES = {
 }
 
 
+def _api_id(alias: str) -> str:
+    """The id a game PA adds later is saved under: its name in PA's data, cut
+    to what the database holds (16) with a short fingerprint of the whole name
+    kept, so two long names can't end up as one."""
+    if len(alias) <= 16:
+        return alias
+    import hashlib
+    return alias[:11] + "-" + hashlib.sha1(alias.encode()).hexdigest()[:4]
+
+
 def _whole(n) -> bool:
     return isinstance(n, int) and not isinstance(n, bool)
 
@@ -412,7 +422,7 @@ def _api_draw(entry, position: int) -> tuple[Draw | None, list[str], str | None]
     alias = game.get("alias") if isinstance(game, dict) else None
     if not isinstance(alias, str) or not alias.strip():
         return None, [f"entry {position + 1}: it has no game name; left out."], None
-    game_id, title = API_GAMES.get(alias, (alias, game.get("displayName") or alias))
+    game_id, title = API_GAMES.get(alias, (_api_id(alias), game.get("displayName") or alias))
     if not isinstance(title, str) or not title.strip():
         title = alias
     if game.get("closed") is True:
@@ -444,10 +454,11 @@ def _api_draw(entry, position: int) -> tuple[Draw | None, list[str], str | None]
             continue
         code = ball.get("abbreviation") if isinstance(ball, dict) else None
         allowed = (ball.get("options") if key == "multiplier" else None) if isinstance(ball, dict) else None
+        lo_b = ball.get("min") if isinstance(ball, dict) and _whole(ball.get("min")) else 0
+        hi_b = ball.get("max") if isinstance(ball, dict) and _whole(ball.get("max")) else None
         if not isinstance(code, str) or not code.strip() or not _whole(value) or value < 0 or (
-                allowed and value not in allowed) or (
-                key == "bonus" and _whole(ball.get("max")) and not
-                (ball.get("min", 0) <= value <= ball["max"])):
+                isinstance(allowed, list) and allowed and value not in allowed) or (
+                key == "bonus" and hi_b is not None and not lo_b <= value <= hi_b):
             return None, [f"{title}: can't read its {key} ball “{value}”; left out."], game_id
         code = code.strip()
         if code not in EXTRA_NAMES:
@@ -482,6 +493,8 @@ def _api_draw(entry, position: int) -> tuple[Draw | None, list[str], str | None]
 
     jackpot_date = None
     raw_next = jackpot.get("nextJackpotDate")
+    if isinstance(raw_next, str) and not raw_next.strip():
+        raw_next = None                         # empty: no next draw yet, as in PA's feed
     if raw_next is not None:
         jackpot_date = _iso_date(raw_next)
         if jackpot_date is None:
@@ -529,7 +542,17 @@ def read_api(body: str | bytes) -> Reading:
     complete = True
     order: list[str] = []
     for position, entry in enumerate(entries):
-        d, notes, game_id = _api_draw(entry, position)
+        try:
+            d, notes, game_id = _api_draw(entry, position)
+        except (TypeError, ValueError, AttributeError, KeyError) as e:
+            # Something in one game's entry of a kind PA never sent: that game
+            # is left out, never the whole reading (the job would stop and the
+            # TVs keep every game's old numbers).
+            game = entry.get("game") if isinstance(entry, dict) else None
+            alias = game.get("alias") if isinstance(game, dict) else None
+            game_id, title = API_GAMES.get(alias, (_api_id(alias), alias)) if isinstance(
+                alias, str) else (None, f"entry {position + 1}")
+            d, notes = None, [f"{title}: part of it can't be read ({type(e).__name__}); left out."]
         if game_id and game_id not in order:
             order.append(game_id)
         for note in notes:
