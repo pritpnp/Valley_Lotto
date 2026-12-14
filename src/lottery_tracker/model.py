@@ -60,7 +60,7 @@ class Game:
     total_is_estimate: bool = True          # False once we have the true count from the detail page
 
     # From the detail page.
-    detail_id: Optional[str] = None         # PA internal id used by View-Scratch-Off.aspx?id=
+    detail_id: Optional[str] = None         # PA's old site's id (View-Scratch-Off.aspx?id=); none since its new site
     odds: Optional[str] = None              # overall odds, e.g. "1:3.38"
 
     # From the PA Bulletin (official full prize structure).
@@ -427,7 +427,7 @@ def merge_games(
 
     Sources:
       * ``remaining``  — prize counts for active games.
-      * ``active``     — authoritative list of games still on sale (ActivePrint).
+      * ``active``     — authoritative list of games still on sale (PA's /games list).
       * ``ended``      — games whose sales have stopped, with claim deadlines.
 
     Precedence: a game on the ``ended`` list is marked ended regardless of the
@@ -467,7 +467,7 @@ def merge_games(
         if "sales_ended" not in merged.source_pages:
             merged.source_pages.append("sales_ended")
 
-    # RULE #1: the ActivePrint list is the source of truth for "still selling".
+    # RULE #1: PA's list of games on sale is the source of truth for "still selling".
     # If a game isn't on it, it's dead — regardless of the other pages.
     active_set = {g.game_number for g in (active or [])}
     if active_set:  # only enforce when we actually have the active list

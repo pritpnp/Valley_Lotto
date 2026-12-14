@@ -2,7 +2,7 @@
 
 Usage:
     python -m lottery_tracker            # fetch live, evaluate, write reports
-    python -m lottery_tracker --offline  # parse local HTML in ./samples instead of the network
+    python -m lottery_tracker --offline  # read PA's data saved in ./samples instead of the network
     python -m lottery_tracker --now 2026-06-26T13:00:00Z   # pin the timestamp (for tests/CI)
 
 Exit code is 0 normally, and 2 if there are CRITICAL alerts (a game you carry
@@ -36,11 +36,11 @@ SAMPLES_DIR = ROOT / "samples"
 
 
 def _load_html(offline: bool) -> tuple[str, str, str]:
-    """Return (active_html, remaining_html, ended_html)."""
+    """Return PA's (active, remaining, ended) lists, as JSON text."""
     if offline:
-        active = (SAMPLES_DIR / "active.html").read_text()
-        remaining = (SAMPLES_DIR / "remaining.html").read_text()
-        ended = (SAMPLES_DIR / "sales_ended.html").read_text()
+        active = (SAMPLES_DIR / "active.json").read_text()
+        remaining = (SAMPLES_DIR / "remaining.json").read_text()
+        ended = (SAMPLES_DIR / "sales_ended.json").read_text()
         return active, remaining, ended
     return fetch.fetch_active(), fetch.fetch_remaining(), fetch.fetch_sales_ended()
 
@@ -49,8 +49,9 @@ def _enrich_with_originals(current, targets, originals, *, offline, save_html,
                            max_new_fetches=10_000):
     """Populate true original prize counts + odds for each target game.
 
-    Fetches each game's detail page (odds + bulletin link) and its PA Bulletin
-    (full prize structure) once, then caches it forever in ``originals`` keyed by
+    Fetches each game's own data from PA (odds + Bulletin link; before PA's new
+    site, its detail page) and its PA Bulletin (full prize structure) once, then
+    caches it forever in ``originals`` keyed by
     game number. ``max_new_fetches`` caps how many *new* games we fetch this run so
     a large first-time catalog fill spreads over a few runs instead of one burst.
     Failures are non-fatal — the game just falls back to estimates.
@@ -72,9 +73,9 @@ def _enrich_with_originals(current, targets, originals, *, offline, save_html,
 
     def _read(num, cached, dhtml, bhtml):
         """Read the prize structure from a game's PA pages into the cache."""
-        info = parse.parse_detail(dhtml)
+        info = parse.parse_game_page(dhtml)
         cached = dict(cached or {})
-        cached.update({"detail_id": current[num].detail_id, **info})
+        cached.update({"detail_id": current[num].detail_id or cached.get("detail_id"), **info})
         if bhtml is not None:
             # Replace the old reading wholesale, so nothing a newer reader
             # dropped lingers on from an older one.
@@ -93,7 +94,8 @@ def _enrich_with_originals(current, targets, originals, *, offline, save_html,
             continue
         cached = originals.get(num)
         stale = (cached or {}).get("parser_version") != parse.PARSER_VERSION
-        dsaved = load_game_page(pages, num, "detail")
+        dsaved = (load_game_page(pages, num, "game", ext="json")
+                  or load_game_page(pages, num, "detail"))
         bsaved = load_game_page(pages, num, "bulletin")
 
         # The reader improved and the pages are on file: re-read, no network.
@@ -104,15 +106,15 @@ def _enrich_with_originals(current, targets, originals, *, offline, save_html,
         # pages on file: fetch them (and keep them this time).
         need = (cached is None or not cached.get("prize_originals")
                 or (cached.get("parser_version") != parse.PARSER_VERSION))
-        if need and g.detail_id and new_fetches < max_new_fetches:
+        if need and new_fetches < max_new_fetches:
             new_fetches += 1
             try:
-                dhtml = _get(fetch.DETAIL_URL.format(id=g.detail_id), f"detail_{g.detail_id}.html")
+                dhtml = _get(fetch.GAME_URL.format(number=num), f"game_{num}.json")
                 if dhtml is not None:
                     if not offline:
-                        save_game_page(pages, num, "detail", dhtml)
-                    b_url = parse.parse_detail(dhtml).get("bulletin_url")
-                    bhtml = _get(b_url, f"bulletin_{g.detail_id}.html") if b_url else None
+                        save_game_page(pages, num, "game", dhtml, ext="json")
+                    b_url = parse.parse_game_page(dhtml).get("bulletin_url")
+                    bhtml = _get(b_url, f"bulletin_{num}.html") if b_url else None
                     if bhtml is not None and not offline:
                         save_game_page(pages, num, "bulletin", bhtml)
                     originals[num] = cached = _read(num, cached, dhtml, bhtml)
@@ -169,13 +171,13 @@ def run(argv: list[str] | None = None) -> int:
 
     if args.save_html and not args.offline:
         SAMPLES_DIR.mkdir(exist_ok=True)
-        (SAMPLES_DIR / "active.html").write_text(active_html)
-        (SAMPLES_DIR / "remaining.html").write_text(remaining_html)
-        (SAMPLES_DIR / "sales_ended.html").write_text(ended_html)
+        (SAMPLES_DIR / "active.json").write_text(active_html)
+        (SAMPLES_DIR / "remaining.json").write_text(remaining_html)
+        (SAMPLES_DIR / "sales_ended.json").write_text(ended_html)
 
-    active = parse.parse_active(active_html)
-    remaining = parse.parse_remaining(remaining_html)
-    ended = parse.parse_sales_ended(ended_html)
+    active = parse.parse_api_list(active_html, view="active")
+    remaining = parse.parse_api_list(remaining_html, view="remaining")
+    ended = parse.parse_api_list(ended_html, view="ended")
     current = merge_games(remaining, ended, active)
 
     state_path = DATA_DIR / "state.json"
@@ -253,7 +255,7 @@ def run(argv: list[str] | None = None) -> int:
         if not args.offline:
             save_raw_html(DATA_DIR / "raw", slug, {
                 "active": active_html, "remaining": remaining_html, "sales_ended": ended_html,
-            })
+            }, ext="json")
         print(f"Data changed -> stored snapshot {slug}", file=sys.stderr)
     else:
         print(f"Identical to previous scrape -> archived in scrape_log only ({slug})",

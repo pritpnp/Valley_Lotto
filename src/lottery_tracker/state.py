@@ -65,17 +65,20 @@ def save_snapshot(snapshots_dir: str | Path, slug: str, games: dict[str, Game],
     return out
 
 
-def save_raw_html(raw_dir: str | Path, slug: str, html_by_name: dict[str, str]) -> Path:
-    """Store the scraped HTML (gzipped) so we keep the raw source, not just parses."""
+def save_raw_html(raw_dir: str | Path, slug: str, html_by_name: dict[str, str], *,
+                  ext: str = "html") -> Path:
+    """Store what was scraped (gzipped) so we keep the raw source, not just parses:
+    PA's pages (``ext`` "html") or, since PA's new site, its data ("json")."""
     d = Path(raw_dir) / slug
     d.mkdir(parents=True, exist_ok=True)
     for name, html in html_by_name.items():
-        with gzip.open(d / f"{name}.html.gz", "wt", encoding="utf-8") as fh:
+        with gzip.open(d / f"{name}.{ext}.gz", "wt", encoding="utf-8") as fh:
             fh.write(html)
     return d
 
 
-def save_game_page(pages_dir: str | Path, game: str, name: str, html: str) -> None:
+def save_game_page(pages_dir: str | Path, game: str, name: str, html: str, *,
+                   ext: str = "html") -> None:
     """Keep a game's own PA page (detail or Bulletin), gzipped, for re-reading.
 
     These are what the prize structure is read from. Keeping them means a better
@@ -83,12 +86,13 @@ def save_game_page(pages_dir: str | Path, game: str, name: str, html: str) -> No
     """
     d = Path(pages_dir) / str(game)
     d.mkdir(parents=True, exist_ok=True)
-    with gzip.open(d / f"{name}.html.gz", "wt", encoding="utf-8") as fh:
+    with gzip.open(d / f"{name}.{ext}.gz", "wt", encoding="utf-8") as fh:
         fh.write(html)
 
 
-def load_game_page(pages_dir: str | Path, game: str, name: str) -> str | None:
-    p = Path(pages_dir) / str(game) / f"{name}.html.gz"
+def load_game_page(pages_dir: str | Path, game: str, name: str, *,
+                   ext: str = "html") -> str | None:
+    p = Path(pages_dir) / str(game) / f"{name}.{ext}.gz"
     if not p.exists():
         return None
     with gzip.open(p, "rt", encoding="utf-8") as fh:
