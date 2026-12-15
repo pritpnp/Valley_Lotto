@@ -618,3 +618,15 @@ def test_a_new_game_with_a_long_name_still_fits_the_database():
     ids = [d.game_id for d in draws.read_api(_api(add)).draws]
     long_ids = [i for i in ids if i.startswith("powerballdo")]
     assert len(long_ids) == 2 and len(set(long_ids)) == 2 and all(len(i) <= 16 for i in long_ids)
+
+
+def test_double_plays_top_prize_is_its_cash_value_whether_or_not_pa_sends_it_that_day():
+    # Dec 14 PA sent the drawing's value ($10,000,000); Dec 15 it left it empty
+    # and the amount was only in the prize table. Either way: the cash value.
+    def no_value(e):
+        _entry(e, "powerballdoubleplay")["latestDrawing"]["jackpot"]["value"] = None
+    for body in (API_DEC14, _api(no_value)):
+        dp = next(d for d in draws.read_api(body).draws if d.game_id == "36")
+        assert (dp.jackpot_text, dp.cash_value_text) == (None, "$10,000,000")
+    mfl = next(d for d in draws.read_api(API_DEC14).draws if d.game_id == "37")
+    assert (mfl.jackpot_text, mfl.cash_value_text) == ("$1,000,000 A Year For Life", None)
