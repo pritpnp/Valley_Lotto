@@ -484,10 +484,16 @@ def _api_draw(entry, position: int) -> tuple[Draw | None, list[str], str | None]
     if annuity:
         jackpot_text, cash_text = annuity, value
     elif shape == "topPrize":
-        if value:
-            cash_text = value
+        # A fixed top prize, given by PA as the drawing's value or (some days
+        # not) only in its prize table. Placed by what it is, not by which of
+        # the two PA filled in that day: a dollar amount as the cash value (as
+        # PA's feed gave Double Play's $10,000,000), one in words as the
+        # jackpot ("$1,000,000 A Year For Life").
+        top = value or _top_prize(game)
+        if money_amount(top) is not None:
+            cash_text = top
         else:
-            jackpot_text = _top_prize(game)
+            jackpot_text = top
     else:
         jackpot_text = value
 
