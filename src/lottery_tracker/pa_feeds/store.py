@@ -452,6 +452,27 @@ def _bare(extras) -> list[tuple]:
     return [(e.get("code"), e.get("value")) for e in extras]
 
 
+def _previous_draw(session, d: Draw):
+    """The game's latest draw before this one, from the same source."""
+    return session.scalar(
+        select(DrawResultRow)
+        .filter(DrawResultRow.source == d.source, DrawResultRow.game_id == d.game_id,
+                DrawResultRow.draw_date < d.draw_date)
+        .order_by(DrawResultRow.draw_date.desc()).limit(1))
+
+
+def _same_as(row, numbers: str, extras: list[dict]) -> bool:
+    return (row is not None and row.numbers == numbers
+            and _bare(json.loads(row.extras or "[]")) == _bare(extras))
+
+
+def _repeat_impossible(d: Draw) -> bool:
+    """A game whose draws can't plausibly come out the same twice running: five
+    or more numbers from a big pool (written "05"). A PICK game can (Pick 2 is
+    one of 100), so it's never taken for a placeholder."""
+    return len(d.numbers) >= 5 and all(len(n) == 2 for n in d.numbers)
+
+
 def _too_long(column: str, value: str | None) -> bool:
     """Longer than its column holds. Postgres refuses such text, and the whole
     run would be lost with it (SQLite, in the tests, doesn't check)."""
@@ -500,7 +521,9 @@ def save_draws(session, draws: list[Draw], now: datetime) -> list[str]:
     ``last_seen_at`` and the jackpot fields. Returns a note for each draw whose
     numbers now read differently from what was first saved (the first reading is
     kept, and the owner is told, since which one is right can't be guessed), and
-    for anything left out because it's too long to save."""
+    for anything left out because it's too long to save. The one exception: a
+    first reading that was the last drawing's numbers, carried in PA's listing of
+    a drawing not drawn yet, isn't saved, or is replaced once the real ones come."""
     notes = []
     old_news = False
     for d in draws:
@@ -512,6 +535,13 @@ def save_draws(session, draws: list[Draw], now: datetime) -> list[str]:
             source=d.source, game_id=d.game_id, draw_date=d.draw_date))
         numbers = " ".join(d.numbers)
         if row is None:
+            # PA lists a drawing hours before it's drawn (Powerball's of Wed Dec
+            # 16 2026 from 7:30 PM, the drawing at 10:59 PM) with the last
+            # drawing's numbers in it. Saved, that put Monday's numbers on the
+            # TVs under Wednesday's date. It's not saved until it has its own.
+            if (d.source == PA_FEED and _repeat_impossible(d)
+                    and _same_as(_previous_draw(session, d), numbers, d.extras)):
+                continue
             if d.source == OLD_SCRAPER:
                 newest = session.scalar(select(func.max(DrawResultRow.draw_date))
                                         .filter_by(source=OLD_SCRAPER, game_id=d.game_id))
@@ -525,9 +555,16 @@ def save_draws(session, draws: list[Draw], now: datetime) -> list[str]:
             session.flush()
             continue
         if row.numbers != numbers or _bare(json.loads(row.extras or "[]")) != _bare(d.extras):
-            notes.append(f"{d.title}, draw of {nice_date(d.draw_date)}: first read as "
-                         f"{_numbers_text(row.numbers.split(), json.loads(row.extras or '[]'))}, "
-                         f"now {_numbers_text(d.numbers, d.extras)}. The first reading is kept.")
+            if d.source == PA_FEED and _repeat_impossible(d) and _same_as(
+                    _previous_draw(session, d), row.numbers, json.loads(row.extras or "[]")):
+                # What was saved was the last drawing's numbers, carried in PA's
+                # listing of this one before it was drawn (see above): these
+                # are this drawing's own, so they replace it, with no alarm.
+                row.numbers, row.extras, row.raw = numbers, json.dumps(d.extras), d.raw
+            else:
+                notes.append(f"{d.title}, draw of {nice_date(d.draw_date)}: first read as "
+                             f"{_numbers_text(row.numbers.split(), json.loads(row.extras or '[]'))}, "
+                             f"now {_numbers_text(d.numbers, d.extras)}. The first reading is kept.")
         row.last_seen_at = now
         row.jackpot_date = d.jackpot_date
         row.jackpot_text, row.jackpot_amount = d.jackpot_text, d.jackpot_amount

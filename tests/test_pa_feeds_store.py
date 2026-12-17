@@ -504,9 +504,12 @@ def run_days(db, first, last, *, mismatch_on=(), skip_mm=(), only=None,
             both.append(("12", date))
         if now.weekday() in MM_DAYS and n not in skip_mm and only in (None, "15"):
             both.append(("15", date))
+        # Each drawing its own numbers, as real ones have (a drawing with the
+        # last one's numbers is taken for PA's placeholder and not saved).
+        day = f"{10 + n % 40:02d}"
         for game, d in both:
-            make = (lambda s, **kw: _pb(s, date=d, **kw)) if game == "12" else \
-                   (lambda s, **kw: _mm(s, d, **kw))
+            make = (lambda s, **kw: _pb(s, date=d, **{"numbers": f"{day} 26 49 50 54", **kw})) \
+                if game == "12" else (lambda s, **kw: _mm(s, d, **{"numbers": f"{day} 19 21 45 67", **kw}))
             if pa:
                 store.save_draws(db, [make("pa_feed")], now)
             if old:
@@ -665,7 +668,8 @@ def test_no_turn_off_message_once_it_has_stopped(db, sent):
     save_fixtures(db, T0)                                           # the old scraper's last news
     store.set_setting(db, store.PBMM_SOURCE, "pa_feed", T0)
     later = T0 + timedelta(days=4, minutes=10)
-    store.save_draws(db, [_pb("pa_feed", date="2026-10-31"), _mm("pa_feed", "2026-10-30")], later)
+    store.save_draws(db, [_pb("pa_feed", date="2026-10-31", numbers="03 09 12 40 61"),
+                          _mm("pa_feed", "2026-10-30", numbers="05 22 33 41 60")], later)
     assert store.advise_old_scraper(db, later) == {"on": False, "fine": False, "off": False}
     assert sent == []
     store.save_draws(db, [_pb("old_scraper", date="2026-10-31")], later)   # it's back
@@ -1663,3 +1667,59 @@ def test_the_workflow_runs_each_job_on_its_schedule():
     assert '"37 * * * *")               what=orders' in run["run"]
     assert "what=all" in run["run"]
     assert "pdfplumber" in Path("requirements-feeds.txt").read_text()
+
+
+# PA lists a drawing hours before it's drawn with the last drawing's numbers in
+# it: Powerball's of Wed Dec 16 2026 from 7:30 PM (drawn 10:59 PM) carried Mon
+# Dec 14's 01 02 49 55 56 PB 11. That reading was saved, the real one was
+# reported as a change and dropped, and the TVs showed Monday's numbers as
+# Wednesday's.
+MON = ("2026-12-14", "01 02 49 55 56", "11")
+WED_REAL = ("2026-12-16", "01 12 15 28 67", "16")
+
+
+def _dec(date, numbers, bonus, game_id="12", title="Powerball"):
+    return Draw(game_id=game_id, title=title, draw_date=date, numbers=numbers.split(),
+                extras=[{"code": "PB", "label": "Powerball", "value": bonus},
+                        {"code": "PP", "label": "Power Play", "value": "02"}])
+
+
+def test_a_drawing_listed_with_the_last_ones_numbers_waits_for_its_own(db):
+    assert store.save_draws(db, [_dec(*MON)], T0) == []
+    carried = _dec("2026-12-16", MON[1], MON[2])
+    assert store.save_draws(db, [carried], T0 + timedelta(hours=1)) == []
+    assert [r.draw_date for r in rows(db, source="pa_feed", game_id="12")] == ["2026-12-14"]
+    assert store.save_draws(db, [_dec(*WED_REAL)], T0 + timedelta(hours=4)) == []
+    wed = [r for r in rows(db, source="pa_feed", game_id="12") if r.draw_date == "2026-12-16"]
+    assert len(wed) == 1 and wed[0].numbers == "01 12 15 28 67"
+    assert json.loads(wed[0].extras)[0]["value"] == "16"
+
+
+def test_a_carried_over_reading_saved_before_is_replaced_by_the_real_one_quietly(db):
+    # What's in the database from Dec 16: Monday's numbers under Wednesday.
+    store.save_draws(db, [_dec(*MON)], T0)
+    db.add(DrawResultRow(source="pa_feed", game_id="12", title="Powerball", draw_date="2026-12-16",
+                         numbers=MON[1], extras=json.dumps(_dec(*MON).extras), raw="",
+                         first_seen_at=T0, last_seen_at=T0))
+    db.flush()
+    assert store.save_draws(db, [_dec(*WED_REAL)], T0 + timedelta(hours=8)) == []
+    wed = [r for r in rows(db, source="pa_feed", game_id="12") if r.draw_date == "2026-12-16"]
+    assert wed[0].numbers == "01 12 15 28 67" and json.loads(wed[0].extras)[0]["value"] == "16"
+
+
+def test_a_real_change_to_a_drawings_numbers_is_still_reported_and_the_first_kept(db):
+    store.save_draws(db, [_dec(*MON)], T0)
+    store.save_draws(db, [_dec(*WED_REAL)], T0 + timedelta(hours=1))
+    notes = store.save_draws(db, [_dec("2026-12-16", "01 12 15 28 66", "16")], T0 + timedelta(hours=2))
+    assert len(notes) == 1 and "The first reading is kept" in notes[0]
+    wed = [r for r in rows(db, source="pa_feed", game_id="12") if r.draw_date == "2026-12-16"]
+    assert wed[0].numbers == "01 12 15 28 67"
+
+
+def test_a_pick_game_coming_out_the_same_twice_running_is_saved(db):
+    def pick(date):
+        return Draw(game_id="31", title="PICK 2 (Day)", draw_date=date, numbers=["7", "3"],
+                    extras=[{"code": "WB", "label": "Wild Ball", "value": "7"}])
+    store.save_draws(db, [pick("2026-12-14")], T0)
+    assert store.save_draws(db, [pick("2026-12-15")], T0 + timedelta(days=1)) == []
+    assert len(rows(db, source="pa_feed", game_id="31")) == 2
