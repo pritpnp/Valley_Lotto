@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-16T22:58:51Z",
+  "captured_at": "2026-12-17T10:52:30Z",
   "games": {
     "1188": {
       "claim_deadline": null,
@@ -878,61 +878,6 @@
       "tier_originals_other": {},
       "top_prize_value": "$25,000",
       "top_prizes_remaining": 1,
-      "top_prizes_total": null,
-      "total_is_estimate": true
-    },
-    "1336": {
-      "claim_deadline": null,
-      "detail_id": null,
-      "first_seen": "2026-06-27T17:06:51Z",
-      "game_number": "1336",
-      "last_changed": null,
-      "name": "My First Million",
-      "odds": null,
-      "on_sale_date": "04/2018",
-      "payout_pct": null,
-      "price": 20.0,
-      "prize_tiers": [
-        {
-          "remaining": 0,
-          "value": "$1,000,000"
-        },
-        {
-          "remaining": 0,
-          "value": "$100,000"
-        },
-        {
-          "remaining": 2,
-          "value": "$10,000"
-        },
-        {
-          "remaining": 236,
-          "value": "$1,000"
-        },
-        {
-          "remaining": 349,
-          "value": "$500"
-        },
-        {
-          "remaining": 1301,
-          "value": "$200"
-        }
-      ],
-      "sales_days": 0.0,
-      "sales_end_date": "12/17/2018",
-      "sales_per_day": null,
-      "sales_readings": 0,
-      "sales_uncertainty": null,
-      "sales_why": null,
-      "source_pages": [
-        "sales_ended"
-      ],
-      "status": "ended",
-      "tickets_printed": null,
-      "tier_originals": {},
-      "tier_originals_other": {},
-      "top_prize_value": "$1,000,000",
-      "top_prizes_remaining": 0,
       "top_prizes_total": null,
       "total_is_estimate": true
     },
@@ -19114,7 +19059,6 @@
       "sales_uncertainty": null,
       "sales_why": null,
       "source_pages": [
-        "remaining",
         "sales_ended"
       ],
       "status": "ended",
@@ -20399,10 +20343,10 @@
           "value": "$100"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
       "sales_per_day": null,
-      "sales_readings": 7,
+      "sales_readings": 8,
       "sales_uncertainty": null,
       "sales_why": "PA's prize counts for this game went up, which can't happen from sales, so its sales speed can't be read from them.",
       "source_pages": [
@@ -20576,11 +20520,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 18923.35,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1116,
+      "sales_per_day": 18799.31,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0931,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -21201,11 +21145,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 5748.05,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.131,
+      "sales_per_day": 5728.86,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1088,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -21764,11 +21708,11 @@
           "value": "$5,000"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 130103.32,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1671,
+      "sales_per_day": 120796.98,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1635,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -21887,11 +21831,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 41526.65,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1191,
+      "sales_per_day": 41622.35,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0984,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22116,11 +22060,11 @@
           "value": "$750"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 40415.49,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1277,
+      "sales_per_day": 41435.38,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1053,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22183,11 +22127,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 36194.63,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1262,
+      "sales_per_day": 36531.63,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1038,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22750,11 +22694,11 @@
           "value": "$900"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 59731.56,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1258,
+      "sales_per_day": 58421.34,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1082,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22818,11 +22762,11 @@
           "value": "$200"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 23247.04,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1264,
+      "sales_per_day": 22862.96,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1073,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23053,11 +22997,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 33877.62,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1238,
+      "sales_per_day": 33977.74,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1021,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23120,11 +23064,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 18488.35,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1193,
+      "sales_per_day": 18396.3,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0993,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23245,11 +23189,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 68759.02,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1317,
+      "sales_per_day": 66953.93,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1144,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23357,11 +23301,11 @@
           "value": "$250"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 11551.61,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1339,
+      "sales_per_day": 11134.42,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1196,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23483,11 +23427,11 @@
           "value": "$200"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 68408.79,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1294,
+      "sales_per_day": 66980.76,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1109,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23550,11 +23494,11 @@
           "value": "$150"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 37702.85,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1235,
+      "sales_per_day": 37946.4,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1017,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23729,11 +23673,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 102792.07,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1209,
+      "sales_per_day": 102004.99,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1011,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23796,11 +23740,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 90977.12,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1216,
+      "sales_per_day": 91436.73,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1002,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23918,11 +23862,11 @@
           "value": "$75"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 31929.52,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1265,
+      "sales_per_day": 31868.48,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1049,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24437,11 +24381,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 140341.34,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1218,
+      "sales_per_day": 139477.56,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1015,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24501,11 +24445,11 @@
           "value": "$200"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 143106.46,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1182,
+      "sales_per_day": 142426.76,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0984,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24568,11 +24512,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 95141.85,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1233,
+      "sales_per_day": 95344.71,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1018,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24633,11 +24577,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 58544.74,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1208,
+      "sales_per_day": 58838.39,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0996,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24754,11 +24698,11 @@
           "value": "$10"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 7025.85,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1242,
+      "sales_per_day": 7052.19,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1024,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24819,11 +24763,11 @@
           "value": "$600"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 132830.64,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.125,
+      "sales_per_day": 131107.42,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1054,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24887,11 +24831,11 @@
           "value": "$1,000"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 376730.7,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1289,
+      "sales_per_day": 375746.49,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1069,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24957,11 +24901,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 37341.51,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1197,
+      "sales_per_day": 37663.75,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0984,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25137,11 +25081,11 @@
           "value": "$10"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 5707.54,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1223,
+      "sales_per_day": 5710.85,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1011,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25199,11 +25143,11 @@
           "value": "$20"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 207538.49,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1216,
+      "sales_per_day": 208673.82,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1002,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25256,11 +25200,11 @@
           "value": "$10"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 129254.04,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1199,
+      "sales_per_day": 129680.64,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0989,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25313,11 +25257,11 @@
           "value": "$5"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 29195.69,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1308,
+      "sales_per_day": 28611.31,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1119,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25374,11 +25318,11 @@
           "value": "$250"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 114049.27,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1215,
+      "sales_per_day": 115504.57,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0999,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25442,11 +25386,11 @@
           "value": "$30"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 15492.94,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1215,
+      "sales_per_day": 15439.7,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1009,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25509,11 +25453,11 @@
           "value": "$20"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 6144.67,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1167,
+      "sales_per_day": 6104.97,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0974,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25576,11 +25520,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 202841.04,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1185,
+      "sales_per_day": 199612.77,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1006,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25644,11 +25588,11 @@
           "value": "$150"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 220379.61,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1212,
+      "sales_per_day": 221972.24,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0998,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25711,11 +25655,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 65397.89,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1323,
+      "sales_per_day": 65454.31,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1094,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25779,11 +25723,11 @@
           "value": "$10"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 7907.9,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1228,
+      "sales_per_day": 7938.14,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1013,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25845,11 +25789,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 255419.84,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1216,
+      "sales_per_day": 254471.16,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.101,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25911,11 +25855,11 @@
           "value": "$250"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 214998.2,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1202,
+      "sales_per_day": 214727.42,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0996,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25978,11 +25922,11 @@
           "value": "$150"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 130692.43,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1196,
+      "sales_per_day": 131310.28,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0986,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26045,11 +25989,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 112150.9,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1211,
+      "sales_per_day": 112515.15,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0999,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26111,11 +26055,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 45631.25,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1213,
+      "sales_per_day": 45614.28,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1004,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26179,11 +26123,11 @@
           "value": "$17"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 20226.65,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1204,
+      "sales_per_day": 20246.22,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0995,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26246,11 +26190,11 @@
           "value": "$600"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 202775.01,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1278,
+      "sales_per_day": 203821.88,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1053,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26314,11 +26258,11 @@
           "value": "$150"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 242118.65,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1227,
+      "sales_per_day": 243269.6,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1011,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26381,11 +26325,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 101505.17,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1224,
+      "sales_per_day": 101585.82,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1012,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26449,11 +26393,11 @@
           "value": "$250"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 170873.32,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1129,
+      "sales_per_day": 170632.74,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0936,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26517,11 +26461,11 @@
           "value": "$10"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 25932.96,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1217,
+      "sales_per_day": 25927.96,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1007,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26582,11 +26526,11 @@
           "value": "$20"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 10930.89,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1247,
+      "sales_per_day": 11013.31,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1026,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26649,11 +26593,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 420957.1,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1218,
+      "sales_per_day": 422121.01,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1005,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26715,11 +26659,11 @@
           "value": "$250"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 419436.84,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1206,
+      "sales_per_day": 420321.75,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0996,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26781,11 +26725,11 @@
           "value": "$200"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 160190.89,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1212,
+      "sales_per_day": 161104.41,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0998,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26848,11 +26792,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 122432.73,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1205,
+      "sales_per_day": 122199.35,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0999,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26915,11 +26859,11 @@
           "value": "$20"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 24857.79,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1248,
+      "sales_per_day": 24897.08,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1031,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26981,11 +26925,11 @@
           "value": "$10"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 14143.85,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1209,
+      "sales_per_day": 14143.41,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27046,11 +26990,11 @@
           "value": "$300"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 273772.94,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.123,
+      "sales_per_day": 272929.16,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1022,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27113,11 +27057,11 @@
           "value": "$150"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 159325.92,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1225,
+      "sales_per_day": 159159.79,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1014,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27184,11 +27128,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 220984.41,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1194,
+      "sales_per_day": 221060.13,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0987,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27251,11 +27195,11 @@
           "value": "$20"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 27539.31,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1223,
+      "sales_per_day": 27428.11,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1016,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27318,11 +27262,11 @@
           "value": "$15"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 18215.99,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1246,
+      "sales_per_day": 18249.49,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1029,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27384,11 +27328,11 @@
           "value": "$75"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 812189.02,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1215,
+      "sales_per_day": 810972.83,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1007,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27447,11 +27391,11 @@
           "value": "$450"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 634598.81,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1205,
+      "sales_per_day": 636249.93,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0995,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27515,11 +27459,11 @@
           "value": "$200"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 893555.61,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1214,
+      "sales_per_day": 897284.1,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1001,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27581,11 +27525,11 @@
           "value": "$150"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 707645.9,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1217,
+      "sales_per_day": 710741.78,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1003,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27648,11 +27592,11 @@
           "value": "$75"
         }
       ],
-      "sales_days": 20.0,
+      "sales_days": 21.4,
       "sales_end_date": null,
-      "sales_per_day": 551053.88,
-      "sales_readings": 6,
-      "sales_uncertainty": 0.1631,
+      "sales_per_day": 547245.12,
+      "sales_readings": 7,
+      "sales_uncertainty": 0.1316,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27715,11 +27659,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 25.1,
+      "sales_days": 26.5,
       "sales_end_date": null,
-      "sales_per_day": 140071.12,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1213,
+      "sales_per_day": 140846.4,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.1,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27782,12 +27726,12 @@
           "value": "$40"
         }
       ],
-      "sales_days": 5.2,
+      "sales_days": 6.6,
       "sales_end_date": null,
       "sales_per_day": null,
-      "sales_readings": 3,
+      "sales_readings": 4,
       "sales_uncertainty": null,
-      "sales_why": "PA has posted 3 prize counts for this game in the last 35 days; it takes 3, at least 7 days apart, to measure sales.",
+      "sales_why": "PA has posted 4 prize counts for this game in the last 35 days; it takes 3, at least 7 days apart, to measure sales.",
       "source_pages": [
         "remaining"
       ],
