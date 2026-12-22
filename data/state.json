@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-22T11:16:35Z",
+  "captured_at": "2026-12-22T21:20:51Z",
   "games": {
     "1188": {
       "claim_deadline": null,
@@ -19704,7 +19704,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1682",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$160 Million Cash Blowout",
       "odds": null,
       "on_sale_date": "03/2024",
@@ -19728,11 +19728,11 @@
           "value": "$3,000"
         },
         {
-          "remaining": 1496,
+          "remaining": 1494,
           "value": "$1,000"
         },
         {
-          "remaining": 3999,
+          "remaining": 3996,
           "value": "$500"
         }
       ],
@@ -20311,7 +20311,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1693",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Keys and Cash",
       "odds": "1:4.42",
       "on_sale_date": "05/2024",
@@ -20335,18 +20335,18 @@
           "value": "$500"
         },
         {
-          "remaining": 1513,
+          "remaining": 1508,
           "value": "$300"
         },
         {
-          "remaining": 2648,
+          "remaining": 2635,
           "value": "$100"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
       "sales_per_day": null,
-      "sales_readings": 8,
+      "sales_readings": 9,
       "sales_uncertainty": null,
       "sales_why": "PA's prize counts for this game went up, which can't happen from sales, so its sales speed can't be read from them.",
       "source_pages": [
@@ -20488,7 +20488,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1696",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Mega Bucks",
       "odds": "1:3.12",
       "on_sale_date": "06/2024",
@@ -20512,19 +20512,19 @@
           "value": "$3,000"
         },
         {
-          "remaining": 4331,
+          "remaining": 4328,
           "value": "$1,000"
         },
         {
-          "remaining": 6985,
+          "remaining": 6977,
           "value": "$500"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 18799.31,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0931,
+      "sales_per_day": 18280.06,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0793,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -20722,7 +20722,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1700",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "All Cash",
       "odds": null,
       "on_sale_date": "08/2024",
@@ -20746,11 +20746,11 @@
           "value": "$1,000"
         },
         {
-          "remaining": 398,
+          "remaining": 397,
           "value": "$500"
         },
         {
-          "remaining": 1987,
+          "remaining": 1985,
           "value": "$200"
         }
       ],
@@ -20890,7 +20890,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1703",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "S\u2019more Crossword",
       "odds": null,
       "on_sale_date": "08/2024",
@@ -20914,11 +20914,11 @@
           "value": "$150"
         },
         {
-          "remaining": 698,
+          "remaining": 697,
           "value": "$100"
         },
         {
-          "remaining": 2419,
+          "remaining": 2418,
           "value": "$50"
         }
       ],
@@ -21001,7 +21001,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1705",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$3,000,000 Golden Ticket",
       "odds": null,
       "on_sale_date": "09/2024",
@@ -21029,7 +21029,7 @@
           "value": "$1,000"
         },
         {
-          "remaining": 8052,
+          "remaining": 8047,
           "value": "$600"
         }
       ],
@@ -21057,7 +21057,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1706",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "GAME OF THRONES\u2122",
       "odds": null,
       "on_sale_date": "09/2024",
@@ -21085,7 +21085,7 @@
           "value": "$300"
         },
         {
-          "remaining": 26962,
+          "remaining": 26956,
           "value": "$200"
         }
       ],
@@ -21113,7 +21113,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1707",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Lucky 13",
       "odds": "1:4.51",
       "on_sale_date": "09/2024",
@@ -21137,19 +21137,19 @@
           "value": "$500"
         },
         {
-          "remaining": 11847,
+          "remaining": 11826,
           "value": "$130"
         },
         {
-          "remaining": 7174,
+          "remaining": 7161,
           "value": "$100"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 5728.86,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1088,
+      "sales_per_day": 5615.09,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0902,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -21708,11 +21708,11 @@
           "value": "$5,000"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 120796.98,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1635,
+      "sales_per_day": 103631.75,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.1885,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -21743,7 +21743,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1718",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$1,000,000 Winnings",
       "odds": null,
       "on_sale_date": "12/2024",
@@ -21767,7 +21767,7 @@
           "value": "$1,000"
         },
         {
-          "remaining": 5994,
+          "remaining": 5991,
           "value": "$400"
         },
         {
@@ -21799,7 +21799,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1719",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Fast $1,000",
       "odds": "1:4.03",
       "on_sale_date": "12/2024",
@@ -21815,27 +21815,27 @@
           "value": "$5,000"
         },
         {
-          "remaining": 17125,
+          "remaining": 17031,
           "value": "$1,000"
         },
         {
-          "remaining": 1913,
+          "remaining": 1902,
           "value": "$150"
         },
         {
-          "remaining": 28923,
+          "remaining": 28783,
           "value": "$100"
         },
         {
-          "remaining": 48040,
+          "remaining": 47817,
           "value": "$50"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 41622.35,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0984,
+      "sales_per_day": 42557.29,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0787,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22028,7 +22028,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1723",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "The Hunt for $3,000,000",
       "odds": "1:3.32",
       "on_sale_date": "01/2025",
@@ -22052,19 +22052,19 @@
           "value": "$5,000"
         },
         {
-          "remaining": 288,
+          "remaining": 284,
           "value": "$1,500"
         },
         {
-          "remaining": 7149,
+          "remaining": 7107,
           "value": "$750"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 41435.38,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1053,
+      "sales_per_day": 42596.48,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0843,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22095,7 +22095,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1724",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Lady Luck",
       "odds": "1:3.74",
       "on_sale_date": "01/2025",
@@ -22111,27 +22111,27 @@
           "value": "$7,000"
         },
         {
-          "remaining": 442,
+          "remaining": 439,
           "value": "$1,000"
         },
         {
-          "remaining": 3471,
+          "remaining": 3446,
           "value": "$700"
         },
         {
-          "remaining": 5909,
+          "remaining": 5868,
           "value": "$300"
         },
         {
-          "remaining": 70821,
+          "remaining": 70421,
           "value": "$100"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 36531.63,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1038,
+      "sales_per_day": 37964.0,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0841,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22161,7 +22161,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1725",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "All About Money",
       "odds": null,
       "on_sale_date": "01/2025",
@@ -22189,7 +22189,7 @@
           "value": "$200"
         },
         {
-          "remaining": 6354,
+          "remaining": 6352,
           "value": "$100"
         }
       ],
@@ -22383,7 +22383,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1729",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "200X the Cash",
       "odds": null,
       "on_sale_date": "03/2025",
@@ -22407,7 +22407,7 @@
           "value": "$4,000"
         },
         {
-          "remaining": 1316,
+          "remaining": 1315,
           "value": "$1,000"
         },
         {
@@ -22439,7 +22439,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1730",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "100X the Cash",
       "odds": null,
       "on_sale_date": "03/2025",
@@ -22463,11 +22463,11 @@
           "value": "$500"
         },
         {
-          "remaining": 2277,
+          "remaining": 2276,
           "value": "$100"
         },
         {
-          "remaining": 3306,
+          "remaining": 3299,
           "value": "$50"
         }
       ],
@@ -22551,7 +22551,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1732",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "50X the Cash",
       "odds": null,
       "on_sale_date": "03/2025",
@@ -22575,11 +22575,11 @@
           "value": "$200"
         },
         {
-          "remaining": 2270,
+          "remaining": 2269,
           "value": "$100"
         },
         {
-          "remaining": 4485,
+          "remaining": 4483,
           "value": "$50"
         }
       ],
@@ -22662,7 +22662,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1734",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "3s a Charm",
       "odds": "1:3.44",
       "on_sale_date": "04/2025",
@@ -22686,19 +22686,19 @@
           "value": "$3,000"
         },
         {
-          "remaining": 646,
+          "remaining": 642,
           "value": "$1,500"
         },
         {
-          "remaining": 3526,
+          "remaining": 3508,
           "value": "$900"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 58421.34,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1082,
+      "sales_per_day": 57699.12,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0885,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22730,7 +22730,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1735",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Six Figures",
       "odds": "1:3.83",
       "on_sale_date": "04/2025",
@@ -22750,23 +22750,23 @@
           "value": "$1,000"
         },
         {
-          "remaining": 855,
+          "remaining": 832,
           "value": "$600"
         },
         {
-          "remaining": 231,
+          "remaining": 221,
           "value": "$300"
         },
         {
-          "remaining": 790,
+          "remaining": 770,
           "value": "$200"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 22862.96,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1073,
+      "sales_per_day": 22532.92,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0881,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22797,7 +22797,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1736",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "High 5",
       "odds": null,
       "on_sale_date": "04/2025",
@@ -22821,11 +22821,11 @@
           "value": "$500"
         },
         {
-          "remaining": 160,
+          "remaining": 159,
           "value": "$250"
         },
         {
-          "remaining": 869,
+          "remaining": 867,
           "value": "$100"
         }
       ],
@@ -22853,7 +22853,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1737",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Neon 9s",
       "odds": null,
       "on_sale_date": "04/2025",
@@ -22873,11 +22873,11 @@
           "value": "$300"
         },
         {
-          "remaining": 2557,
+          "remaining": 2556,
           "value": "$90"
         },
         {
-          "remaining": 954,
+          "remaining": 953,
           "value": "$50"
         },
         {
@@ -22909,7 +22909,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1738",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Jackpot",
       "odds": null,
       "on_sale_date": "05/2025",
@@ -22929,15 +22929,15 @@
           "value": "$5,000"
         },
         {
-          "remaining": 4099,
+          "remaining": 4095,
           "value": "$1,000"
         },
         {
-          "remaining": 3982,
+          "remaining": 3980,
           "value": "$500"
         },
         {
-          "remaining": 2170,
+          "remaining": 2169,
           "value": "$250"
         }
       ],
@@ -22965,7 +22965,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1739",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "MONOPOLY SECRET VAULT",
       "odds": "1:4.59",
       "on_sale_date": "05/2025",
@@ -22981,27 +22981,27 @@
           "value": "$10,000"
         },
         {
-          "remaining": 85,
+          "remaining": 81,
           "value": "$1,000"
         },
         {
-          "remaining": 737,
+          "remaining": 721,
           "value": "$500"
         },
         {
-          "remaining": 3436,
+          "remaining": 3335,
           "value": "$400"
         },
         {
-          "remaining": 5393,
+          "remaining": 5279,
           "value": "$100"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 33977.74,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1021,
+      "sales_per_day": 35780.08,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0848,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23032,7 +23032,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1740",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Bonus Ball Bingo",
       "odds": "1:4.38",
       "on_sale_date": "05/2025",
@@ -23048,27 +23048,27 @@
           "value": "$3,000"
         },
         {
-          "remaining": 28,
+          "remaining": 27,
           "value": "$1,000"
         },
         {
-          "remaining": 417,
+          "remaining": 409,
           "value": "$300"
         },
         {
-          "remaining": 774,
+          "remaining": 764,
           "value": "$150"
         },
         {
-          "remaining": 4133,
+          "remaining": 4093,
           "value": "$100"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 18396.3,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0993,
+      "sales_per_day": 18454.41,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0796,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23101,7 +23101,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1741",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Win It All",
       "odds": null,
       "on_sale_date": "05/2025",
@@ -23121,7 +23121,7 @@
           "value": "$250"
         },
         {
-          "remaining": 134,
+          "remaining": 132,
           "value": "$100"
         },
         {
@@ -23129,7 +23129,7 @@
           "value": "$50"
         },
         {
-          "remaining": 3040,
+          "remaining": 3038,
           "value": "$25"
         }
       ],
@@ -23157,7 +23157,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1742",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$3 Million Mega Moolah Multiplier",
       "odds": "1:3.49",
       "on_sale_date": "07/2025",
@@ -23181,19 +23181,19 @@
           "value": "$3,000"
         },
         {
-          "remaining": 1613,
+          "remaining": 1586,
           "value": "$1,000"
         },
         {
-          "remaining": 594,
+          "remaining": 587,
           "value": "$500"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 66953.93,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1144,
+      "sales_per_day": 68526.17,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0911,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23225,7 +23225,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1743",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$50, $100 or $500",
       "odds": null,
       "on_sale_date": "07/2025",
@@ -23237,11 +23237,11 @@
           "value": "$500"
         },
         {
-          "remaining": 7194,
+          "remaining": 7178,
           "value": "$100"
         },
         {
-          "remaining": 24612,
+          "remaining": 24564,
           "value": "$50"
         }
       ],
@@ -23269,7 +23269,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1744",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Goat Load of Cash Crossword",
       "odds": "1:4.44",
       "on_sale_date": "07/2025",
@@ -23293,19 +23293,19 @@
           "value": "$1,000"
         },
         {
-          "remaining": 113,
+          "remaining": 112,
           "value": "$500"
         },
         {
-          "remaining": 101,
+          "remaining": 99,
           "value": "$250"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 11134.42,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1196,
+      "sales_per_day": 10212.0,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.1207,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23339,7 +23339,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1745",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Win Pigs Fly",
       "odds": null,
       "on_sale_date": "07/2025",
@@ -23359,15 +23359,15 @@
           "value": "$400"
         },
         {
-          "remaining": 2294,
+          "remaining": 2292,
           "value": "$100"
         },
         {
-          "remaining": 1976,
+          "remaining": 1975,
           "value": "$40"
         },
         {
-          "remaining": 13957,
+          "remaining": 13947,
           "value": "$20"
         }
       ],
@@ -23395,7 +23395,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1746",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Millionaire Loading",
       "odds": "1:3.46",
       "on_sale_date": "08/2025",
@@ -23415,23 +23415,23 @@
           "value": "$4,000"
         },
         {
-          "remaining": 237,
+          "remaining": 228,
           "value": "$1,000"
         },
         {
-          "remaining": 1370,
+          "remaining": 1288,
           "value": "$400"
         },
         {
-          "remaining": 476,
+          "remaining": 444,
           "value": "$200"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 66980.76,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1109,
+      "sales_per_day": 64550.21,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0958,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23462,7 +23462,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1747",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "JURASSIC PARK",
       "odds": "1:3.82",
       "on_sale_date": "08/2025",
@@ -23478,27 +23478,27 @@
           "value": "$10,000"
         },
         {
-          "remaining": 240,
+          "remaining": 239,
           "value": "$1,000"
         },
         {
-          "remaining": 327,
+          "remaining": 326,
           "value": "$500"
         },
         {
-          "remaining": 3403,
+          "remaining": 3388,
           "value": "$250"
         },
         {
-          "remaining": 37406,
+          "remaining": 37205,
           "value": "$150"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 37946.4,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1017,
+      "sales_per_day": 38919.13,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0814,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23529,7 +23529,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1748",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Money Maker",
       "odds": null,
       "on_sale_date": "08/2025",
@@ -23549,15 +23549,15 @@
           "value": "$500"
         },
         {
-          "remaining": 1103,
+          "remaining": 1100,
           "value": "$150"
         },
         {
-          "remaining": 18220,
+          "remaining": 18210,
           "value": "$75"
         },
         {
-          "remaining": 27844,
+          "remaining": 27823,
           "value": "$50"
         }
       ],
@@ -23585,7 +23585,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1749",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Simply A Buck",
       "odds": null,
       "on_sale_date": "08/2025",
@@ -23601,19 +23601,19 @@
           "value": "$500"
         },
         {
-          "remaining": 32,
+          "remaining": 31,
           "value": "$100"
         },
         {
-          "remaining": 870,
+          "remaining": 866,
           "value": "$50"
         },
         {
-          "remaining": 1701,
+          "remaining": 1691,
           "value": "$20"
         },
         {
-          "remaining": 8043,
+          "remaining": 8007,
           "value": "$10"
         }
       ],
@@ -23641,7 +23641,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1750",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Cash Spectacular",
       "odds": "1:3.57",
       "on_sale_date": "09/2025",
@@ -23665,19 +23665,19 @@
           "value": "$5,000"
         },
         {
-          "remaining": 1524,
+          "remaining": 1507,
           "value": "$1,000"
         },
         {
-          "remaining": 2081,
+          "remaining": 2056,
           "value": "$500"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 102004.99,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1011,
+      "sales_per_day": 103143.67,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0807,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23708,7 +23708,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1751",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Extreme Green",
       "odds": "1:3.49",
       "on_sale_date": "09/2025",
@@ -23724,27 +23724,27 @@
           "value": "$5,000"
         },
         {
-          "remaining": 1506,
+          "remaining": 1444,
           "value": "$500"
         },
         {
-          "remaining": 1683,
+          "remaining": 1625,
           "value": "$200"
         },
         {
-          "remaining": 2045,
+          "remaining": 1970,
           "value": "$100"
         },
         {
-          "remaining": 62911,
+          "remaining": 60774,
           "value": "$50"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 91436.73,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1002,
+      "sales_per_day": 94006.76,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0805,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23774,7 +23774,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1752",
-      "last_changed": "2026-12-09T01:45:30Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Winning 7s",
       "odds": null,
       "on_sale_date": "09/2025",
@@ -23802,7 +23802,7 @@
           "value": "$500"
         },
         {
-          "remaining": 54,
+          "remaining": 52,
           "value": "$200"
         }
       ],
@@ -23830,7 +23830,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1753",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Crossword Extra",
       "odds": "1:4.00",
       "on_sale_date": "09/2025",
@@ -23846,27 +23846,27 @@
           "value": "$5,000"
         },
         {
-          "remaining": 79,
+          "remaining": 78,
           "value": "$300"
         },
         {
-          "remaining": 77,
+          "remaining": 72,
           "value": "$250"
         },
         {
-          "remaining": 618,
+          "remaining": 598,
           "value": "$150"
         },
         {
-          "remaining": 1275,
+          "remaining": 1210,
           "value": "$75"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 31868.48,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1049,
+      "sales_per_day": 32288.81,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0837,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23901,7 +23901,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1754",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Mini Monsters $100 Blowout",
       "odds": null,
       "on_sale_date": "09/2025",
@@ -23909,27 +23909,27 @@
       "price": 2.0,
       "prize_tiers": [
         {
-          "remaining": 7071,
+          "remaining": 7063,
           "value": "$100"
         },
         {
-          "remaining": 770,
+          "remaining": 769,
           "value": "$50"
         },
         {
-          "remaining": 1725,
+          "remaining": 1724,
           "value": "$40"
         },
         {
-          "remaining": 18150,
+          "remaining": 18128,
           "value": "$10"
         },
         {
-          "remaining": 50150,
+          "remaining": 50082,
           "value": "$5"
         },
         {
-          "remaining": 93408,
+          "remaining": 93297,
           "value": "$4"
         }
       ],
@@ -23948,7 +23948,7 @@
       "tier_originals": {},
       "tier_originals_other": {},
       "top_prize_value": "$100",
-      "top_prizes_remaining": 7071,
+      "top_prizes_remaining": 7063,
       "top_prizes_total": null,
       "total_is_estimate": true
     },
@@ -23957,7 +23957,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1755",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Merry Money Match",
       "odds": null,
       "on_sale_date": "11/2025",
@@ -23985,7 +23985,7 @@
           "value": "$500"
         },
         {
-          "remaining": 13244,
+          "remaining": 13243,
           "value": "$300"
         }
       ],
@@ -24013,7 +24013,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1756",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Fro$ted Fortune",
       "odds": null,
       "on_sale_date": "11/2025",
@@ -24033,15 +24033,15 @@
           "value": "$1,000"
         },
         {
-          "remaining": 8051,
+          "remaining": 8050,
           "value": "$500"
         },
         {
-          "remaining": 15776,
+          "remaining": 15766,
           "value": "$100"
         },
         {
-          "remaining": 58762,
+          "remaining": 58719,
           "value": "$50"
         }
       ],
@@ -24069,7 +24069,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1757",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$2,500 Festive Frenzy",
       "odds": null,
       "on_sale_date": "11/2025",
@@ -24077,7 +24077,7 @@
       "price": 10.0,
       "prize_tiers": [
         {
-          "remaining": 137,
+          "remaining": 136,
           "value": "$2,500"
         },
         {
@@ -24085,19 +24085,19 @@
           "value": "$500"
         },
         {
-          "remaining": 1057,
+          "remaining": 1053,
           "value": "$250"
         },
         {
-          "remaining": 4204,
+          "remaining": 4189,
           "value": "$100"
         },
         {
-          "remaining": 8887,
+          "remaining": 8843,
           "value": "$50"
         },
         {
-          "remaining": 58386,
+          "remaining": 58060,
           "value": "$20"
         }
       ],
@@ -24116,7 +24116,7 @@
       "tier_originals": {},
       "tier_originals_other": {},
       "top_prize_value": "$2,500",
-      "top_prizes_remaining": 137,
+      "top_prizes_remaining": 136,
       "top_prizes_total": null,
       "total_is_estimate": true
     },
@@ -24125,7 +24125,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1758",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "ELF",
       "odds": null,
       "on_sale_date": "11/2025",
@@ -24149,11 +24149,11 @@
           "value": "$500"
         },
         {
-          "remaining": 2781,
+          "remaining": 2766,
           "value": "$100"
         },
         {
-          "remaining": 7024,
+          "remaining": 6980,
           "value": "$50"
         }
       ],
@@ -24181,7 +24181,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1759",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Trim the Tree X-word",
       "odds": null,
       "on_sale_date": "11/2025",
@@ -24201,7 +24201,7 @@
           "value": "$1,000"
         },
         {
-          "remaining": 25,
+          "remaining": 24,
           "value": "$500"
         },
         {
@@ -24209,7 +24209,7 @@
           "value": "$250"
         },
         {
-          "remaining": 857,
+          "remaining": 851,
           "value": "$100"
         }
       ],
@@ -24237,7 +24237,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1760",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Snow Place Like Home",
       "odds": null,
       "on_sale_date": "11/2025",
@@ -24257,15 +24257,15 @@
           "value": "$500"
         },
         {
-          "remaining": 516,
+          "remaining": 514,
           "value": "$100"
         },
         {
-          "remaining": 973,
+          "remaining": 970,
           "value": "$50"
         },
         {
-          "remaining": 3324,
+          "remaining": 3306,
           "value": "$30"
         }
       ],
@@ -24293,7 +24293,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1761",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Ho Ho Ho",
       "odds": null,
       "on_sale_date": "11/2025",
@@ -24305,23 +24305,23 @@
           "value": "$500"
         },
         {
-          "remaining": 249,
+          "remaining": 247,
           "value": "$50"
         },
         {
-          "remaining": 770,
+          "remaining": 762,
           "value": "$25"
         },
         {
-          "remaining": 13405,
+          "remaining": 13310,
           "value": "$10"
         },
         {
-          "remaining": 27972,
+          "remaining": 27756,
           "value": "$5"
         },
         {
-          "remaining": 47727,
+          "remaining": 47415,
           "value": "$4"
         }
       ],
@@ -24349,7 +24349,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1762",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$1,000,000 a Year for Life",
       "odds": "1:3.74",
       "on_sale_date": "12/2025",
@@ -24373,19 +24373,19 @@
           "value": "$5,000"
         },
         {
-          "remaining": 9226,
+          "remaining": 9179,
           "value": "$1,000"
         },
         {
-          "remaining": 65082,
+          "remaining": 64790,
           "value": "$500"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 139477.56,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1015,
+      "sales_per_day": 142438.3,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0811,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24413,7 +24413,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1763",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$500,000 a Year for Life",
       "odds": "1:3.46",
       "on_sale_date": "12/2025",
@@ -24433,23 +24433,23 @@
           "value": "$5,000"
         },
         {
-          "remaining": 792,
+          "remaining": 785,
           "value": "$1,000"
         },
         {
-          "remaining": 9410,
+          "remaining": 9282,
           "value": "$500"
         },
         {
-          "remaining": 9944,
+          "remaining": 9811,
           "value": "$200"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 142426.76,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0984,
+      "sales_per_day": 145199.19,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0786,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24480,7 +24480,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1764",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$20,000 a Month for Life",
       "odds": "1:3.60",
       "on_sale_date": "12/2025",
@@ -24496,27 +24496,27 @@
           "value": "$10,000"
         },
         {
-          "remaining": 309,
+          "remaining": 307,
           "value": "$1,000"
         },
         {
-          "remaining": 5283,
+          "remaining": 5194,
           "value": "$500"
         },
         {
-          "remaining": 31976,
+          "remaining": 31466,
           "value": "$100"
         },
         {
-          "remaining": 73770,
+          "remaining": 72617,
           "value": "$50"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 95344.71,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1018,
+      "sales_per_day": 97276.49,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0813,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24545,7 +24545,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1765",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$10,000 a Month for Life",
       "odds": "1:4.07",
       "on_sale_date": "12/2025",
@@ -24561,27 +24561,27 @@
           "value": "$5,000"
         },
         {
-          "remaining": 122,
+          "remaining": 114,
           "value": "$1,000"
         },
         {
-          "remaining": 624,
+          "remaining": 588,
           "value": "$500"
         },
         {
-          "remaining": 5305,
+          "remaining": 5017,
           "value": "$100"
         },
         {
-          "remaining": 12423,
+          "remaining": 11688,
           "value": "$50"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 58838.39,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0996,
+      "sales_per_day": 60645.58,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0802,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24610,7 +24610,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1766",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "LOVE IS BLIND",
       "odds": null,
       "on_sale_date": "12/2025",
@@ -24626,7 +24626,7 @@
           "value": "$2,000"
         },
         {
-          "remaining": 181,
+          "remaining": 180,
           "value": "$400"
         },
         {
@@ -24634,11 +24634,11 @@
           "value": "$100"
         },
         {
-          "remaining": 1430,
+          "remaining": 1425,
           "value": "$40"
         },
         {
-          "remaining": 24712,
+          "remaining": 24616,
           "value": "$20"
         }
       ],
@@ -24666,7 +24666,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1767",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$500 a Week for Life",
       "odds": "1:4.77",
       "on_sale_date": "12/2025",
@@ -24682,27 +24682,27 @@
           "value": "$1,000"
         },
         {
-          "remaining": 130,
+          "remaining": 126,
           "value": "$100"
         },
         {
-          "remaining": 840,
+          "remaining": 818,
           "value": "$40"
         },
         {
-          "remaining": 1476,
+          "remaining": 1420,
           "value": "$20"
         },
         {
-          "remaining": 25035,
+          "remaining": 24332,
           "value": "$10"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 7052.19,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1024,
+      "sales_per_day": 7260.67,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0822,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24731,7 +24731,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1768",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$120,000,000 Payout",
       "odds": "1:3.09",
       "on_sale_date": "01/2026",
@@ -24755,19 +24755,19 @@
           "value": "$3,000"
         },
         {
-          "remaining": 1035,
+          "remaining": 1021,
           "value": "$1,500"
         },
         {
-          "remaining": 2684,
+          "remaining": 2653,
           "value": "$600"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 131107.42,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1054,
+      "sales_per_day": 132796.52,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0841,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24799,7 +24799,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1769",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Code Word Crossword",
       "odds": "1:3.62",
       "on_sale_date": "01/2026",
@@ -24827,15 +24827,15 @@
           "value": "$2,500"
         },
         {
-          "remaining": 999,
+          "remaining": 963,
           "value": "$1,000"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 375746.49,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1069,
+      "sales_per_day": 374742.48,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0863,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24869,7 +24869,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1770",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "PHILADELPHIA 76ERS",
       "odds": "1:3.79",
       "on_sale_date": "01/2026",
@@ -24889,23 +24889,23 @@
           "value": "$5,000"
         },
         {
-          "remaining": 146,
+          "remaining": 145,
           "value": "$1,776"
         },
         {
-          "remaining": 286,
+          "remaining": 283,
           "value": "$500"
         },
         {
-          "remaining": 1292,
+          "remaining": 1268,
           "value": "$100"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 37663.75,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0984,
+      "sales_per_day": 39044.92,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0799,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24937,7 +24937,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1771",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Big Bonus Triple Play",
       "odds": null,
       "on_sale_date": "01/2026",
@@ -24961,11 +24961,11 @@
           "value": "$300"
         },
         {
-          "remaining": 323,
+          "remaining": 322,
           "value": "$150"
         },
         {
-          "remaining": 280,
+          "remaining": 276,
           "value": "$90"
         }
       ],
@@ -24993,7 +24993,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1772",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Find the Leprechaun",
       "odds": null,
       "on_sale_date": "01/2026",
@@ -25009,19 +25009,19 @@
           "value": "$3,000"
         },
         {
-          "remaining": 97,
+          "remaining": 96,
           "value": "$300"
         },
         {
-          "remaining": 321,
+          "remaining": 320,
           "value": "$100"
         },
         {
-          "remaining": 361,
+          "remaining": 360,
           "value": "$70"
         },
         {
-          "remaining": 4056,
+          "remaining": 4038,
           "value": "$30"
         }
       ],
@@ -25049,7 +25049,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1773",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "5 Star Wins",
       "odds": "1:4.21",
       "on_sale_date": "01/2026",
@@ -25065,27 +25065,27 @@
           "value": "$1,000"
         },
         {
-          "remaining": 182,
+          "remaining": 177,
           "value": "$100"
         },
         {
-          "remaining": 247,
+          "remaining": 243,
           "value": "$50"
         },
         {
-          "remaining": 5448,
+          "remaining": 5353,
           "value": "$25"
         },
         {
-          "remaining": 25522,
+          "remaining": 25142,
           "value": "$10"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 5710.85,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1011,
+      "sales_per_day": 5839.95,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0809,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25115,7 +25115,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1774",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$500 Blowout",
       "odds": "1:2.72",
       "on_sale_date": "03/2026",
@@ -25123,31 +25123,31 @@
       "price": 20.0,
       "prize_tiers": [
         {
-          "remaining": 21451,
+          "remaining": 20861,
           "value": "$500"
         },
         {
-          "remaining": 12474,
+          "remaining": 12146,
           "value": "$200"
         },
         {
-          "remaining": 48851,
+          "remaining": 47527,
           "value": "$100"
         },
         {
-          "remaining": 237086,
+          "remaining": 230605,
           "value": "$50"
         },
         {
-          "remaining": 692693,
+          "remaining": 674322,
           "value": "$20"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 208673.82,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1002,
+      "sales_per_day": 214869.17,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0806,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25163,7 +25163,7 @@
       },
       "tier_originals_other": {},
       "top_prize_value": "$500",
-      "top_prizes_remaining": 21451,
+      "top_prizes_remaining": 20861,
       "top_prizes_total": 57000,
       "total_is_estimate": false
     },
@@ -25172,7 +25172,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1775",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$250 Blowout",
       "odds": "1:2.89",
       "on_sale_date": "03/2026",
@@ -25180,31 +25180,31 @@
       "price": 10.0,
       "prize_tiers": [
         {
-          "remaining": 29165,
+          "remaining": 28568,
           "value": "$250"
         },
         {
-          "remaining": 28769,
+          "remaining": 28234,
           "value": "$100"
         },
         {
-          "remaining": 61642,
+          "remaining": 60502,
           "value": "$50"
         },
         {
-          "remaining": 567260,
+          "remaining": 556601,
           "value": "$25"
         },
         {
-          "remaining": 977647,
+          "remaining": 960079,
           "value": "$10"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 129680.64,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0989,
+      "sales_per_day": 132780.39,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0792,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25220,7 +25220,7 @@
       },
       "tier_originals_other": {},
       "top_prize_value": "$250",
-      "top_prizes_remaining": 29165,
+      "top_prizes_remaining": 28568,
       "top_prizes_total": 67500,
       "total_is_estimate": false
     },
@@ -25229,7 +25229,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1776",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$100 Blowout",
       "odds": "1:3.01",
       "on_sale_date": "03/2026",
@@ -25237,31 +25237,31 @@
       "price": 5.0,
       "prize_tiers": [
         {
-          "remaining": 2523,
+          "remaining": 2346,
           "value": "$100"
         },
         {
-          "remaining": 1984,
+          "remaining": 1862,
           "value": "$50"
         },
         {
-          "remaining": 13886,
+          "remaining": 13051,
           "value": "$25"
         },
         {
-          "remaining": 43989,
+          "remaining": 41938,
           "value": "$10"
         },
         {
-          "remaining": 112061,
+          "remaining": 107139,
           "value": "$5"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 28611.31,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1119,
+      "sales_per_day": 27651.21,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0959,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25277,7 +25277,7 @@
       },
       "tier_originals_other": {},
       "top_prize_value": "$100",
-      "top_prizes_remaining": 2523,
+      "top_prizes_remaining": 2346,
       "top_prizes_total": 61600,
       "total_is_estimate": false
     },
@@ -25286,7 +25286,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1777",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Money Box Bingo",
       "odds": "1:3.66",
       "on_sale_date": "03/2026",
@@ -25310,19 +25310,19 @@
           "value": "$1,000"
         },
         {
-          "remaining": 97,
+          "remaining": 86,
           "value": "$500"
         },
         {
-          "remaining": 1187,
+          "remaining": 1082,
           "value": "$250"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 115504.57,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0999,
+      "sales_per_day": 119113.84,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0805,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25354,7 +25354,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1778",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Money Rush",
       "odds": "1:3.54",
       "on_sale_date": "03/2026",
@@ -25374,23 +25374,23 @@
           "value": "$500"
         },
         {
-          "remaining": 681,
+          "remaining": 651,
           "value": "$100"
         },
         {
-          "remaining": 1025,
+          "remaining": 999,
           "value": "$50"
         },
         {
-          "remaining": 2944,
+          "remaining": 2833,
           "value": "$30"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 15439.7,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1009,
+      "sales_per_day": 15644.95,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0806,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25421,7 +25421,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1779",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "A Latte Money",
       "odds": "1:4.25",
       "on_sale_date": "03/2026",
@@ -25441,23 +25441,23 @@
           "value": "$200"
         },
         {
-          "remaining": 382,
+          "remaining": 379,
           "value": "$100"
         },
         {
-          "remaining": 801,
+          "remaining": 794,
           "value": "$40"
         },
         {
-          "remaining": 12271,
+          "remaining": 12155,
           "value": "$20"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 6104.97,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0974,
+      "sales_per_day": 6131.98,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.078,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25488,7 +25488,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1780",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Triple Red 777",
       "odds": "1:3.11",
       "on_sale_date": "04/2026",
@@ -25512,19 +25512,19 @@
           "value": "$3,000"
         },
         {
-          "remaining": 1044,
+          "remaining": 1031,
           "value": "$1,500"
         },
         {
-          "remaining": 2712,
+          "remaining": 2672,
           "value": "$500"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 199612.77,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1006,
+      "sales_per_day": 193314.92,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0863,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25556,7 +25556,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1781",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Win Win Win",
       "odds": "1:3.12",
       "on_sale_date": "04/2026",
@@ -25572,27 +25572,27 @@
           "value": "$10,000"
         },
         {
-          "remaining": 11,
+          "remaining": 10,
           "value": "$1,000"
         },
         {
-          "remaining": 746,
+          "remaining": 694,
           "value": "$500"
         },
         {
-          "remaining": 1729,
+          "remaining": 1632,
           "value": "$250"
         },
         {
-          "remaining": 21760,
+          "remaining": 20436,
           "value": "$150"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 221972.24,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0998,
+      "sales_per_day": 229558.59,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0806,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25623,7 +25623,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1782",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "GUS\u00ae",
       "odds": "1:3.76",
       "on_sale_date": "04/2026",
@@ -25643,23 +25643,23 @@
           "value": "$1,000"
         },
         {
-          "remaining": 60,
+          "remaining": 57,
           "value": "$500"
         },
         {
-          "remaining": 176,
+          "remaining": 166,
           "value": "$200"
         },
         {
-          "remaining": 595,
+          "remaining": 548,
           "value": "$100"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 65454.31,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1094,
+      "sales_per_day": 68775.08,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0896,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25691,7 +25691,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1783",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "GOLD FISH\u00ae",
       "odds": "1:4.32",
       "on_sale_date": "04/2026",
@@ -25703,31 +25703,31 @@
           "value": "$2,500"
         },
         {
-          "remaining": 56,
+          "remaining": 55,
           "value": "$500"
         },
         {
-          "remaining": 307,
+          "remaining": 302,
           "value": "$100"
         },
         {
-          "remaining": 559,
+          "remaining": 546,
           "value": "$50"
         },
         {
-          "remaining": 16815,
+          "remaining": 16555,
           "value": "$20"
         },
         {
-          "remaining": 41423,
+          "remaining": 40821,
           "value": "$10"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 7938.14,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1013,
+      "sales_per_day": 8076.82,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0809,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25757,7 +25757,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1784",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Million Dollar Win It All",
       "odds": "1:3.61",
       "on_sale_date": "06/2026",
@@ -25781,19 +25781,19 @@
           "value": "$5,000"
         },
         {
-          "remaining": 1959,
+          "remaining": 1948,
           "value": "$1,000"
         },
         {
-          "remaining": 71077,
+          "remaining": 70654,
           "value": "$500"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 254471.16,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.101,
+      "sales_per_day": 258926.59,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0806,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25823,7 +25823,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1785",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "THE GAME OF LIFE",
       "odds": "1:3.43",
       "on_sale_date": "06/2026",
@@ -25843,23 +25843,23 @@
           "value": "$5,000"
         },
         {
-          "remaining": 3052,
+          "remaining": 3016,
           "value": "$1,000"
         },
         {
-          "remaining": 6388,
+          "remaining": 6298,
           "value": "$500"
         },
         {
-          "remaining": 49773,
+          "remaining": 49098,
           "value": "$250"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 214727.42,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0996,
+      "sales_per_day": 217882.87,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0795,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25890,7 +25890,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1786",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Ruby Rich3s",
       "odds": "1:3.45",
       "on_sale_date": "06/2026",
@@ -25906,27 +25906,27 @@
           "value": "$30,000"
         },
         {
-          "remaining": 340,
+          "remaining": 333,
           "value": "$1,500"
         },
         {
-          "remaining": 656,
+          "remaining": 649,
           "value": "$600"
         },
         {
-          "remaining": 6256,
+          "remaining": 6159,
           "value": "$300"
         },
         {
-          "remaining": 13917,
+          "remaining": 13723,
           "value": "$150"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 131310.28,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0986,
+      "sales_per_day": 135537.55,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0795,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25957,7 +25957,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1787",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Fever Doubler",
       "odds": "1:3.56",
       "on_sale_date": "06/2026",
@@ -25973,27 +25973,27 @@
           "value": "$10,000"
         },
         {
-          "remaining": 40,
+          "remaining": 39,
           "value": "$1,000"
         },
         {
-          "remaining": 569,
+          "remaining": 534,
           "value": "$500"
         },
         {
-          "remaining": 6894,
+          "remaining": 6367,
           "value": "$100"
         },
         {
-          "remaining": 13351,
+          "remaining": 12172,
           "value": "$50"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 112515.15,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0999,
+      "sales_per_day": 115599.88,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0802,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26023,7 +26023,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1788",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Lights, Camera, Crossword",
       "odds": "1:3.57",
       "on_sale_date": "06/2026",
@@ -26039,27 +26039,27 @@
           "value": "$1,000"
         },
         {
-          "remaining": 1273,
+          "remaining": 1239,
           "value": "$200"
         },
         {
-          "remaining": 4269,
+          "remaining": 4184,
           "value": "$100"
         },
         {
-          "remaining": 6408,
+          "remaining": 6291,
           "value": "$80"
         },
         {
-          "remaining": 10747,
+          "remaining": 10545,
           "value": "$50"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 45614.28,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1004,
+      "sales_per_day": 46374.44,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0802,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26091,7 +26091,7 @@
       "detail_id": null,
       "first_seen": "2026-06-27T17:06:51Z",
       "game_number": "1789",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Super 7s",
       "odds": "1:3.38",
       "on_sale_date": "06/2026",
@@ -26107,27 +26107,27 @@
           "value": "$1,000"
         },
         {
-          "remaining": 163,
+          "remaining": 161,
           "value": "$200"
         },
         {
-          "remaining": 2958,
+          "remaining": 2906,
           "value": "$70"
         },
         {
-          "remaining": 1423,
+          "remaining": 1398,
           "value": "$35"
         },
         {
-          "remaining": 49028,
+          "remaining": 48077,
           "value": "$17"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 20246.22,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0995,
+      "sales_per_day": 20593.81,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0795,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26158,7 +26158,7 @@
       "detail_id": null,
       "first_seen": "2026-07-06T18:16:25Z",
       "game_number": "1790",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$1,500,000 Super Star",
       "odds": "1:3.00",
       "on_sale_date": "07/2026",
@@ -26182,19 +26182,19 @@
           "value": "$3,000"
         },
         {
-          "remaining": 1170,
+          "remaining": 1150,
           "value": "$1,500"
         },
         {
-          "remaining": 2084,
+          "remaining": 2050,
           "value": "$600"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 203821.88,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1053,
+      "sales_per_day": 209188.23,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0842,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26226,7 +26226,7 @@
       "detail_id": null,
       "first_seen": "2026-07-06T18:16:25Z",
       "game_number": "1791",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "VIP Bonus Cash",
       "odds": "1:3.36",
       "on_sale_date": "07/2026",
@@ -26242,27 +26242,27 @@
           "value": "$10,000"
         },
         {
-          "remaining": 267,
+          "remaining": 256,
           "value": "$1,000"
         },
         {
-          "remaining": 434,
+          "remaining": 427,
           "value": "$500"
         },
         {
-          "remaining": 3836,
+          "remaining": 3722,
           "value": "$250"
         },
         {
-          "remaining": 39484,
+          "remaining": 38352,
           "value": "$150"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 243269.6,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1011,
+      "sales_per_day": 250208.91,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0812,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26293,7 +26293,7 @@
       "detail_id": null,
       "first_seen": "2026-07-06T18:16:25Z",
       "game_number": "1792",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Wild Side",
       "odds": "1:3.45",
       "on_sale_date": "07/2026",
@@ -26309,27 +26309,27 @@
           "value": "$10,000"
         },
         {
-          "remaining": 15,
+          "remaining": 14,
           "value": "$1,000"
         },
         {
-          "remaining": 323,
+          "remaining": 311,
           "value": "$500"
         },
         {
-          "remaining": 581,
+          "remaining": 561,
           "value": "$200"
         },
         {
-          "remaining": 5820,
+          "remaining": 5620,
           "value": "$100"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 101585.82,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1012,
+      "sales_per_day": 102943.06,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0808,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26361,7 +26361,7 @@
       "detail_id": null,
       "first_seen": "2026-07-06T18:16:25Z",
       "game_number": "1793",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Crossword Deluxe",
       "odds": "1:3.86",
       "on_sale_date": "07/2026",
@@ -26381,23 +26381,23 @@
           "value": "$5,000"
         },
         {
-          "remaining": 316,
+          "remaining": 304,
           "value": "$1,000"
         },
         {
-          "remaining": 1816,
+          "remaining": 1759,
           "value": "$500"
         },
         {
-          "remaining": 3743,
+          "remaining": 3636,
           "value": "$250"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 170632.74,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0936,
+      "sales_per_day": 173246.64,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0748,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26429,7 +26429,7 @@
       "detail_id": null,
       "first_seen": "2026-07-06T18:16:25Z",
       "game_number": "1794",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "$20 Frenzy",
       "odds": "1:3.59",
       "on_sale_date": "07/2026",
@@ -26437,35 +26437,35 @@
       "price": 2.0,
       "prize_tiers": [
         {
-          "remaining": 42,
+          "remaining": 40,
           "value": "$2,000"
         },
         {
-          "remaining": 182,
+          "remaining": 175,
           "value": "$200"
         },
         {
-          "remaining": 266,
+          "remaining": 243,
           "value": "$100"
         },
         {
-          "remaining": 1101,
+          "remaining": 1058,
           "value": "$40"
         },
         {
-          "remaining": 63087,
+          "remaining": 60340,
           "value": "$20"
         },
         {
-          "remaining": 10628,
+          "remaining": 10178,
           "value": "$10"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 25927.96,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1007,
+      "sales_per_day": 26581.32,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0807,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26485,7 +26485,7 @@
       },
       "tier_originals_other": {},
       "top_prize_value": "$2,000",
-      "top_prizes_remaining": 42,
+      "top_prizes_remaining": 40,
       "top_prizes_total": 100,
       "total_is_estimate": false
     },
@@ -26494,7 +26494,7 @@
       "detail_id": null,
       "first_seen": "2026-07-06T18:16:25Z",
       "game_number": "1795",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Bright Buck$",
       "odds": "1:4.25",
       "on_sale_date": "07/2026",
@@ -26510,27 +26510,27 @@
           "value": "$500"
         },
         {
-          "remaining": 660,
+          "remaining": 645,
           "value": "$100"
         },
         {
-          "remaining": 1106,
+          "remaining": 1082,
           "value": "$50"
         },
         {
-          "remaining": 893,
+          "remaining": 879,
           "value": "$40"
         },
         {
-          "remaining": 27107,
+          "remaining": 26731,
           "value": "$20"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 11013.31,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1026,
+      "sales_per_day": 11348.21,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0825,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26561,7 +26561,7 @@
       "detail_id": null,
       "first_seen": "2026-08-10T17:00:29Z",
       "game_number": "1796",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Ca$h Money",
       "odds": "1:3.63",
       "on_sale_date": "08/2026",
@@ -26585,19 +26585,19 @@
           "value": "$5,000"
         },
         {
-          "remaining": 1232,
+          "remaining": 1214,
           "value": "$1,000"
         },
         {
-          "remaining": 47023,
+          "remaining": 46382,
           "value": "$500"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 422121.01,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1005,
+      "sales_per_day": 433262.57,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0806,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26627,7 +26627,7 @@
       "detail_id": null,
       "first_seen": "2026-08-10T17:00:29Z",
       "game_number": "1797",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Snake, Rattle and Roll",
       "odds": "1:3.43",
       "on_sale_date": "08/2026",
@@ -26647,23 +26647,23 @@
           "value": "$5,000"
         },
         {
-          "remaining": 8982,
+          "remaining": 8698,
           "value": "$1,000"
         },
         {
-          "remaining": 5560,
+          "remaining": 5331,
           "value": "$500"
         },
         {
-          "remaining": 5225,
+          "remaining": 5018,
           "value": "$250"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 420321.75,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0996,
+      "sales_per_day": 427735.14,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0795,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26693,7 +26693,7 @@
       "detail_id": null,
       "first_seen": "2026-08-10T17:00:29Z",
       "game_number": "1798",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "THE WIZARD OF OZ\u2122 THE GREAT AND POWERFUL OZ",
       "odds": "1:3.52",
       "on_sale_date": "08/2026",
@@ -26709,27 +26709,27 @@
           "value": "$4,000"
         },
         {
-          "remaining": 557,
+          "remaining": 544,
           "value": "$1,000"
         },
         {
-          "remaining": 17946,
+          "remaining": 17735,
           "value": "$600"
         },
         {
-          "remaining": 3487,
+          "remaining": 3434,
           "value": "$400"
         },
         {
-          "remaining": 16656,
+          "remaining": 16452,
           "value": "$200"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 161104.41,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0998,
+      "sales_per_day": 165958.76,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0803,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26760,7 +26760,7 @@
       "detail_id": null,
       "first_seen": "2026-08-10T17:00:29Z",
       "game_number": "1799",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "THE WIZARD OF OZ\u2122 YELLOW BRICK ROAD",
       "odds": "1:3.92",
       "on_sale_date": "08/2026",
@@ -26772,31 +26772,31 @@
           "value": "$200,000"
         },
         {
-          "remaining": 31,
+          "remaining": 29,
           "value": "$1,000"
         },
         {
-          "remaining": 1101,
+          "remaining": 1074,
           "value": "$500"
         },
         {
-          "remaining": 3409,
+          "remaining": 3304,
           "value": "$150"
         },
         {
-          "remaining": 41848,
+          "remaining": 40560,
           "value": "$75"
         },
         {
-          "remaining": 36902,
+          "remaining": 35827,
           "value": "$50"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 122199.35,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0999,
+      "sales_per_day": 124597.6,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0798,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26827,7 +26827,7 @@
       "detail_id": null,
       "first_seen": "2026-08-10T17:00:29Z",
       "game_number": "1800",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Winner Winner Chicken Dinner",
       "odds": "1:4.05",
       "on_sale_date": "08/2026",
@@ -26843,27 +26843,27 @@
           "value": "$1,000"
         },
         {
-          "remaining": 196,
+          "remaining": 191,
           "value": "$400"
         },
         {
-          "remaining": 1679,
+          "remaining": 1624,
           "value": "$100"
         },
         {
-          "remaining": 22021,
+          "remaining": 21408,
           "value": "$30"
         },
         {
-          "remaining": 30747,
+          "remaining": 30014,
           "value": "$20"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 24897.08,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1031,
+      "sales_per_day": 25285.58,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0823,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26893,7 +26893,7 @@
       "detail_id": null,
       "first_seen": "2026-08-10T17:00:29Z",
       "game_number": "1801",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "THE WIZARD OF OZ\u2122 GLINDA THE GOOD WITCH",
       "odds": "1:4.13",
       "on_sale_date": "08/2026",
@@ -26905,31 +26905,31 @@
           "value": "$5,000"
         },
         {
-          "remaining": 137,
+          "remaining": 135,
           "value": "$500"
         },
         {
-          "remaining": 391,
+          "remaining": 388,
           "value": "$100"
         },
         {
-          "remaining": 11915,
+          "remaining": 11701,
           "value": "$50"
         },
         {
-          "remaining": 5367,
+          "remaining": 5294,
           "value": "$20"
         },
         {
-          "remaining": 47094,
+          "remaining": 46380,
           "value": "$10"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 14143.41,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1,
+      "sales_per_day": 14362.62,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0799,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26958,7 +26958,7 @@
       "detail_id": null,
       "first_seen": "2026-09-11T19:05:55Z",
       "game_number": "1802",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "GAME SHOW EXPERIENCE",
       "odds": "1:2.74",
       "on_sale_date": "09/2026",
@@ -26982,19 +26982,19 @@
           "value": "$3,000"
         },
         {
-          "remaining": 3985,
+          "remaining": 3928,
           "value": "$500"
         },
         {
-          "remaining": 19862,
+          "remaining": 19598,
           "value": "$300"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 272929.16,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1022,
+      "sales_per_day": 275466.74,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0816,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27025,7 +27025,7 @@
       "detail_id": null,
       "first_seen": "2026-09-11T19:05:55Z",
       "game_number": "1803",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Candy-Coated Ca$h",
       "odds": "1:2.72",
       "on_sale_date": "09/2026",
@@ -27041,27 +27041,27 @@
           "value": "$5,000"
         },
         {
-          "remaining": 379,
+          "remaining": 378,
           "value": "$1,000"
         },
         {
-          "remaining": 3750,
+          "remaining": 3703,
           "value": "$500"
         },
         {
-          "remaining": 7458,
+          "remaining": 7355,
           "value": "$250"
         },
         {
-          "remaining": 10054,
+          "remaining": 9929,
           "value": "$150"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 159159.79,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1014,
+      "sales_per_day": 163366.1,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0813,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27096,7 +27096,7 @@
       "detail_id": null,
       "first_seen": "2026-09-11T19:05:55Z",
       "game_number": "1804",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Fat Stacks",
       "odds": "1:3.84",
       "on_sale_date": "09/2026",
@@ -27112,27 +27112,27 @@
           "value": "$5,000"
         },
         {
-          "remaining": 131,
+          "remaining": 123,
           "value": "$1,000"
         },
         {
-          "remaining": 783,
+          "remaining": 727,
           "value": "$500"
         },
         {
-          "remaining": 9487,
+          "remaining": 8783,
           "value": "$250"
         },
         {
-          "remaining": 4890,
+          "remaining": 4542,
           "value": "$100"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 221060.13,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0987,
+      "sales_per_day": 223730.12,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0789,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27163,7 +27163,7 @@
       "detail_id": null,
       "first_seen": "2026-09-11T19:05:55Z",
       "game_number": "1805",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Ghostbusters\u2122",
       "odds": "1:3.61",
       "on_sale_date": "09/2026",
@@ -27175,31 +27175,31 @@
           "value": "$10,000"
         },
         {
-          "remaining": 16,
+          "remaining": 15,
           "value": "$1,000"
         },
         {
-          "remaining": 173,
+          "remaining": 166,
           "value": "$400"
         },
         {
-          "remaining": 1121,
+          "remaining": 1086,
           "value": "$100"
         },
         {
-          "remaining": 4928,
+          "remaining": 4788,
           "value": "$40"
         },
         {
-          "remaining": 29920,
+          "remaining": 29042,
           "value": "$20"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 27428.11,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1016,
+      "sales_per_day": 27504.57,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0815,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27230,7 +27230,7 @@
       "detail_id": null,
       "first_seen": "2026-09-11T19:05:55Z",
       "game_number": "1806",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Cash Grab",
       "odds": "1:4.26",
       "on_sale_date": "09/2026",
@@ -27238,35 +27238,35 @@
       "price": 1.0,
       "prize_tiers": [
         {
-          "remaining": 38,
+          "remaining": 37,
           "value": "$1,000"
         },
         {
-          "remaining": 106,
+          "remaining": 103,
           "value": "$150"
         },
         {
-          "remaining": 1136,
+          "remaining": 1107,
           "value": "$100"
         },
         {
-          "remaining": 4548,
+          "remaining": 4454,
           "value": "$50"
         },
         {
-          "remaining": 3029,
+          "remaining": 2979,
           "value": "$30"
         },
         {
-          "remaining": 53258,
+          "remaining": 52293,
           "value": "$15"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 18249.49,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1029,
+      "sales_per_day": 18524.66,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0821,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27287,7 +27287,7 @@
       },
       "tier_originals_other": {},
       "top_prize_value": "$1,000",
-      "top_prizes_remaining": 38,
+      "top_prizes_remaining": 37,
       "top_prizes_total": 50,
       "total_is_estimate": false
     },
@@ -27296,7 +27296,7 @@
       "detail_id": null,
       "first_seen": "2026-11-02T12:13:07Z",
       "game_number": "1807",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Festive $5,000",
       "odds": "1:3.47",
       "on_sale_date": "11/2026",
@@ -27308,31 +27308,31 @@
           "value": "$5,000"
         },
         {
-          "remaining": 2968,
+          "remaining": 2787,
           "value": "$500"
         },
         {
-          "remaining": 17424,
+          "remaining": 16314,
           "value": "$250"
         },
         {
-          "remaining": 15043,
+          "remaining": 14172,
           "value": "$150"
         },
         {
-          "remaining": 154781,
+          "remaining": 145365,
           "value": "$100"
         },
         {
-          "remaining": 105572,
+          "remaining": 99333,
           "value": "$75"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 810972.83,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1007,
+      "sales_per_day": 828107.62,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0804,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27359,7 +27359,7 @@
       "detail_id": null,
       "first_seen": "2026-11-02T12:13:07Z",
       "game_number": "1808",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Let it Snow",
       "odds": "1:2.85",
       "on_sale_date": "11/2026",
@@ -27379,23 +27379,23 @@
           "value": "$25,000"
         },
         {
-          "remaining": 476,
+          "remaining": 457,
           "value": "$2,500"
         },
         {
-          "remaining": 11792,
+          "remaining": 11230,
           "value": "$900"
         },
         {
-          "remaining": 12968,
+          "remaining": 12295,
           "value": "$450"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 636249.93,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.0995,
+      "sales_per_day": 651773.92,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0797,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27427,7 +27427,7 @@
       "detail_id": null,
       "first_seen": "2026-11-02T12:13:07Z",
       "game_number": "1809",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Merry & Bright",
       "odds": "1:3.11",
       "on_sale_date": "11/2026",
@@ -27447,23 +27447,23 @@
           "value": "$5,000"
         },
         {
-          "remaining": 3556,
+          "remaining": 3263,
           "value": "$1,000"
         },
         {
-          "remaining": 16266,
+          "remaining": 14573,
           "value": "$500"
         },
         {
-          "remaining": 8057,
+          "remaining": 7206,
           "value": "$200"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 897284.1,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1001,
+      "sales_per_day": 925923.11,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0807,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27493,7 +27493,7 @@
       "detail_id": null,
       "first_seen": "2026-11-02T12:13:07Z",
       "game_number": "1810",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "North Pole Payout",
       "odds": "1:3.38",
       "on_sale_date": "11/2026",
@@ -27509,27 +27509,27 @@
           "value": "$10,000"
         },
         {
-          "remaining": 214,
+          "remaining": 195,
           "value": "$1,000"
         },
         {
-          "remaining": 230,
+          "remaining": 196,
           "value": "$500"
         },
         {
-          "remaining": 3241,
+          "remaining": 2835,
           "value": "$250"
         },
         {
-          "remaining": 24904,
+          "remaining": 21628,
           "value": "$150"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 710741.78,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1003,
+      "sales_per_day": 733994.27,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0809,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27560,7 +27560,7 @@
       "detail_id": null,
       "first_seen": "2026-11-02T12:13:07Z",
       "game_number": "1811",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "What\u2019s Under the Tree",
       "odds": "1:3.65",
       "on_sale_date": "11/2026",
@@ -27576,27 +27576,27 @@
           "value": "$10,000"
         },
         {
-          "remaining": 213,
+          "remaining": 186,
           "value": "$1,000"
         },
         {
-          "remaining": 572,
+          "remaining": 481,
           "value": "$500"
         },
         {
-          "remaining": 5149,
+          "remaining": 4351,
           "value": "$150"
         },
         {
-          "remaining": 14139,
+          "remaining": 11952,
           "value": "$75"
         }
       ],
-      "sales_days": 21.4,
+      "sales_days": 26.9,
       "sales_end_date": null,
-      "sales_per_day": 547245.12,
-      "sales_readings": 7,
-      "sales_uncertainty": 0.1316,
+      "sales_per_day": 563700.53,
+      "sales_readings": 8,
+      "sales_uncertainty": 0.0995,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27627,7 +27627,7 @@
       "detail_id": null,
       "first_seen": "2026-11-02T12:13:07Z",
       "game_number": "1812",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Jingle All the Way",
       "odds": "1:3.69",
       "on_sale_date": "11/2026",
@@ -27643,27 +27643,27 @@
           "value": "$3,000"
         },
         {
-          "remaining": 107,
+          "remaining": 96,
           "value": "$1,000"
         },
         {
-          "remaining": 212,
+          "remaining": 181,
           "value": "$300"
         },
         {
-          "remaining": 901,
+          "remaining": 772,
           "value": "$100"
         },
         {
-          "remaining": 4787,
+          "remaining": 4251,
           "value": "$50"
         }
       ],
-      "sales_days": 26.5,
+      "sales_days": 31.9,
       "sales_end_date": null,
-      "sales_per_day": 140846.4,
-      "sales_readings": 8,
-      "sales_uncertainty": 0.1,
+      "sales_per_day": 147021.16,
+      "sales_readings": 9,
+      "sales_uncertainty": 0.0819,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27694,7 +27694,7 @@
       "detail_id": null,
       "first_seen": "2026-11-02T23:23:58Z",
       "game_number": "1813",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Minty Multiplier",
       "odds": "1:3.47",
       "on_sale_date": "11/2026",
@@ -27706,32 +27706,32 @@
           "value": "$12,000"
         },
         {
-          "remaining": 35,
+          "remaining": 33,
           "value": "$1,000"
         },
         {
-          "remaining": 137,
+          "remaining": 112,
           "value": "$500"
         },
         {
-          "remaining": 1094,
+          "remaining": 975,
           "value": "$100"
         },
         {
-          "remaining": 2931,
+          "remaining": 2559,
           "value": "$50"
         },
         {
-          "remaining": 3720,
+          "remaining": 3280,
           "value": "$40"
         }
       ],
-      "sales_days": 6.6,
+      "sales_days": 12.1,
       "sales_end_date": null,
-      "sales_per_day": null,
-      "sales_readings": 4,
-      "sales_uncertainty": null,
-      "sales_why": "PA has posted 4 prize counts for this game in the last 35 days; it takes 3, at least 7 days apart, to measure sales.",
+      "sales_per_day": 120811.35,
+      "sales_readings": 5,
+      "sales_uncertainty": 0.2226,
+      "sales_why": null,
       "source_pages": [
         "remaining"
       ],
@@ -27761,7 +27761,7 @@
       "detail_id": null,
       "first_seen": "2026-11-02T23:23:58Z",
       "game_number": "1814",
-      "last_changed": "2026-12-16T00:10:38Z",
+      "last_changed": "2026-12-22T21:20:51Z",
       "name": "Santa is Coming",
       "odds": "1:3.48",
       "on_sale_date": "11/2026",
@@ -27773,23 +27773,23 @@
           "value": "$2,500"
         },
         {
-          "remaining": 13,
+          "remaining": 12,
           "value": "$500"
         },
         {
-          "remaining": 15,
+          "remaining": 14,
           "value": "$250"
         },
         {
-          "remaining": 584,
+          "remaining": 538,
           "value": "$100"
         },
         {
-          "remaining": 1057,
+          "remaining": 978,
           "value": "$50"
         },
         {
-          "remaining": 18646,
+          "remaining": 17247,
           "value": "$25"
         }
       ],
