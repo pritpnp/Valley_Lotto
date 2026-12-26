@@ -1723,3 +1723,35 @@ def test_a_pick_game_coming_out_the_same_twice_running_is_saved(db):
     store.save_draws(db, [pick("2026-12-14")], T0)
     assert store.save_draws(db, [pick("2026-12-15")], T0 + timedelta(days=1)) == []
     assert len(rows(db, source="pa_feed", game_id="31")) == 2
+
+
+def _pick_day(date, numbers, wild, game_id="31", title="PICK 2 (Day)"):
+    return Draw(game_id=game_id, title=title, draw_date=date, numbers=numbers.split(),
+                extras=[{"code": "WB", "label": "Wild Ball", "value": wild}])
+
+
+def test_a_wild_ball_carried_from_the_last_drawing_is_replaced_by_the_drawn_one_quietly(db):
+    # Fri Dec 25 2026: PA's PICK 2 Day had the new numbers, 2 6, but Thursday's
+    # Wild Ball 5 for a while; the drawn Wild Ball was 0.
+    store.save_draws(db, [_pick_day("2026-12-24", "2 4", "5")], T0)
+    store.save_draws(db, [_pick_day("2026-12-25", "2 6", "5")], T0 + timedelta(days=1))
+    notes = store.save_draws(db, [_pick_day("2026-12-25", "2 6", "0")], T0 + timedelta(days=1, hours=1))
+    assert notes == []
+    dec25 = [r for r in rows(db, source="pa_feed", game_id="31") if r.draw_date == "2026-12-25"]
+    assert dec25[0].numbers == "2 6" and json.loads(dec25[0].extras)[0]["value"] == "0"
+
+
+def test_a_changed_wild_ball_that_wasnt_the_last_drawings_is_still_reported(db):
+    store.save_draws(db, [_pick_day("2026-12-24", "2 4", "5")], T0)
+    store.save_draws(db, [_pick_day("2026-12-25", "2 6", "3")], T0 + timedelta(days=1))
+    notes = store.save_draws(db, [_pick_day("2026-12-25", "2 6", "0")], T0 + timedelta(days=1, hours=1))
+    assert len(notes) == 1 and "The first reading is kept" in notes[0]
+
+
+def test_a_change_with_one_part_carried_and_another_not_is_still_reported(db):
+    # New numbers AND a carried Wild Ball in the first reading, then other numbers:
+    # the numbers weren't the last drawing's, so which reading is right can't be told.
+    store.save_draws(db, [_pick_day("2026-12-24", "2 4", "5")], T0)
+    store.save_draws(db, [_pick_day("2026-12-25", "2 6", "5")], T0 + timedelta(days=1))
+    notes = store.save_draws(db, [_pick_day("2026-12-25", "2 7", "0")], T0 + timedelta(days=1, hours=1))
+    assert len(notes) == 1
