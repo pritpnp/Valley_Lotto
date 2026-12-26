@@ -466,6 +466,30 @@ def _same_as(row, numbers: str, extras: list[dict]) -> bool:
             and _bare(json.loads(row.extras or "[]")) == _bare(extras))
 
 
+def _carried_over(previous, row, numbers: str, extras: list[dict]) -> bool:
+    """The saved reading of a drawing had, in every part the new reading changes
+    (its numbers, or one extra ball), what the game's previous drawing had there:
+    PA's listing of this drawing still carried it then. PA does that with the
+    whole drawing (Powerball, Wed Dec 16 2026: Monday's numbers until it was
+    drawn) and with one ball (the PICK Day games, Fri Dec 25 2026: the new
+    numbers, but Thursday's Wild Ball 5 until PA put in the drawn 0)."""
+    if previous is None:
+        return False
+    changed = False
+    if row.numbers != numbers:
+        if row.numbers != previous.numbers:
+            return False
+        changed = True
+    saved = dict(_bare(json.loads(row.extras or "[]")))
+    now, before = dict(_bare(extras)), dict(_bare(json.loads(previous.extras or "[]")))
+    for code in set(saved) | set(now):
+        if saved.get(code) != now.get(code):
+            if code not in saved or saved[code] != before.get(code):
+                return False
+            changed = True
+    return changed
+
+
 def _repeat_impossible(d: Draw) -> bool:
     """A game whose draws can't plausibly come out the same twice running: five
     or more numbers from a big pool (written "05"). A PICK game can (Pick 2 is
@@ -522,8 +546,9 @@ def save_draws(session, draws: list[Draw], now: datetime) -> list[str]:
     numbers now read differently from what was first saved (the first reading is
     kept, and the owner is told, since which one is right can't be guessed), and
     for anything left out because it's too long to save. The one exception: a
-    first reading that was the last drawing's numbers, carried in PA's listing of
-    a drawing not drawn yet, isn't saved, or is replaced once the real ones come."""
+    first reading that was (all or part) the last drawing's, carried in PA's
+    listing of a drawing not filled in yet, isn't saved (all of it, in a game
+    that can't repeat) or is replaced once the real ones come."""
     notes = []
     old_news = False
     for d in draws:
@@ -555,11 +580,11 @@ def save_draws(session, draws: list[Draw], now: datetime) -> list[str]:
             session.flush()
             continue
         if row.numbers != numbers or _bare(json.loads(row.extras or "[]")) != _bare(d.extras):
-            if d.source == PA_FEED and _repeat_impossible(d) and _same_as(
-                    _previous_draw(session, d), row.numbers, json.loads(row.extras or "[]")):
-                # What was saved was the last drawing's numbers, carried in PA's
-                # listing of this one before it was drawn (see above): these
-                # are this drawing's own, so they replace it, with no alarm.
+            if d.source == PA_FEED and _carried_over(_previous_draw(session, d), row,
+                                                     numbers, d.extras):
+                # What was saved was (in part) the last drawing's, carried in
+                # PA's listing of this one before PA filled it in: these are
+                # this drawing's own, so they replace it, with no alarm.
                 row.numbers, row.extras, row.raw = numbers, json.dumps(d.extras), d.raw
             else:
                 notes.append(f"{d.title}, draw of {nice_date(d.draw_date)}: first read as "
