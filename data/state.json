@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-27T20:30:33Z",
+  "captured_at": "2026-12-28T12:55:47Z",
   "games": {
     "1188": {
       "claim_deadline": null,
@@ -20343,7 +20343,7 @@
           "value": "$100"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
       "sales_per_day": null,
       "sales_readings": 9,
@@ -20520,11 +20520,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 18280.06,
+      "sales_per_day": 16501.34,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0793,
+      "sales_uncertainty": 0.1244,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -21145,11 +21145,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 5615.09,
+      "sales_per_day": 5032.07,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0902,
+      "sales_uncertainty": 0.1325,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -21708,11 +21708,11 @@
           "value": "$5,000"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 103631.75,
+      "sales_per_day": 71102.5,
       "sales_readings": 9,
-      "sales_uncertainty": 0.1885,
+      "sales_uncertainty": 0.3327,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -21831,11 +21831,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 42557.29,
+      "sales_per_day": 40655.97,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0787,
+      "sales_uncertainty": 0.1013,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22060,11 +22060,11 @@
           "value": "$750"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 42596.48,
+      "sales_per_day": 41516.99,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0843,
+      "sales_uncertainty": 0.1014,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22127,11 +22127,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 37964.0,
+      "sales_per_day": 36902.5,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0841,
+      "sales_uncertainty": 0.1004,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22694,11 +22694,11 @@
           "value": "$900"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 57699.12,
+      "sales_per_day": 51872.7,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0885,
+      "sales_uncertainty": 0.128,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22762,11 +22762,11 @@
           "value": "$200"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 22532.92,
+      "sales_per_day": 20245.54,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0881,
+      "sales_uncertainty": 0.1284,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -22997,11 +22997,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 35780.08,
+      "sales_per_day": 35181.89,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0848,
+      "sales_uncertainty": 0.097,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23064,11 +23064,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 18454.41,
+      "sales_per_day": 17154.54,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0796,
+      "sales_uncertainty": 0.1112,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23189,11 +23189,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 68526.17,
+      "sales_per_day": 63957.38,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0911,
+      "sales_uncertainty": 0.1169,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23301,11 +23301,11 @@
           "value": "$250"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 10212.0,
+      "sales_per_day": 8182.38,
       "sales_readings": 9,
-      "sales_uncertainty": 0.1207,
+      "sales_uncertainty": 0.1991,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23427,11 +23427,11 @@
           "value": "$200"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 64550.21,
+      "sales_per_day": 56083.82,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0958,
+      "sales_uncertainty": 0.1466,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23494,11 +23494,11 @@
           "value": "$150"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 38919.13,
+      "sales_per_day": 37284.26,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0814,
+      "sales_uncertainty": 0.1028,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23673,11 +23673,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 103143.67,
+      "sales_per_day": 96484.17,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0807,
+      "sales_uncertainty": 0.1092,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23740,11 +23740,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 94006.76,
+      "sales_per_day": 90344.62,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0805,
+      "sales_uncertainty": 0.1008,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -23862,11 +23862,11 @@
           "value": "$75"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 32288.81,
+      "sales_per_day": 30251.26,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0837,
+      "sales_uncertainty": 0.1114,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24381,11 +24381,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 142438.3,
+      "sales_per_day": 134804.47,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0811,
+      "sales_uncertainty": 0.1056,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24445,11 +24445,11 @@
           "value": "$200"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 145199.19,
+      "sales_per_day": 137690.83,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0786,
+      "sales_uncertainty": 0.1032,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24512,11 +24512,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 97276.49,
+      "sales_per_day": 92351.66,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0813,
+      "sales_uncertainty": 0.1054,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24577,11 +24577,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 60645.58,
+      "sales_per_day": 58488.6,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0802,
+      "sales_uncertainty": 0.0994,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24698,11 +24698,11 @@
           "value": "$10"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 7260.67,
+      "sales_per_day": 6967.19,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0822,
+      "sales_uncertainty": 0.1026,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24763,11 +24763,11 @@
           "value": "$600"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 132796.52,
+      "sales_per_day": 123715.89,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0841,
+      "sales_uncertainty": 0.1126,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24831,11 +24831,11 @@
           "value": "$1,000"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 374742.48,
+      "sales_per_day": 343821.59,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0863,
+      "sales_uncertainty": 0.1207,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -24901,11 +24901,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 39044.92,
+      "sales_per_day": 38054.78,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0799,
+      "sales_uncertainty": 0.0959,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25081,11 +25081,11 @@
           "value": "$10"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 5839.95,
+      "sales_per_day": 5557.42,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0809,
+      "sales_uncertainty": 0.1041,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25143,11 +25143,11 @@
           "value": "$20"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 214869.17,
+      "sales_per_day": 206919.14,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0806,
+      "sales_uncertainty": 0.1003,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25200,11 +25200,11 @@
           "value": "$10"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 132780.39,
+      "sales_per_day": 127060.28,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0792,
+      "sales_uncertainty": 0.1012,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25257,11 +25257,11 @@
           "value": "$5"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 27651.21,
+      "sales_per_day": 24098.39,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0959,
+      "sales_uncertainty": 0.1453,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25318,11 +25318,11 @@
           "value": "$250"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 119113.84,
+      "sales_per_day": 115652.02,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0805,
+      "sales_uncertainty": 0.0981,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25386,11 +25386,11 @@
           "value": "$30"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 15644.95,
+      "sales_per_day": 14701.8,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0806,
+      "sales_uncertainty": 0.1079,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25453,11 +25453,11 @@
           "value": "$20"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 6131.98,
+      "sales_per_day": 5717.56,
       "sales_readings": 9,
-      "sales_uncertainty": 0.078,
+      "sales_uncertainty": 0.1089,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25520,11 +25520,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 193314.92,
+      "sales_per_day": 171068.42,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0863,
+      "sales_uncertainty": 0.1343,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25588,11 +25588,11 @@
           "value": "$150"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 229558.59,
+      "sales_per_day": 222530.82,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0806,
+      "sales_uncertainty": 0.0982,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25655,11 +25655,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 68775.08,
+      "sales_per_day": 66992.18,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0896,
+      "sales_uncertainty": 0.1042,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25723,11 +25723,11 @@
           "value": "$10"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 8076.82,
+      "sales_per_day": 7656.63,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0809,
+      "sales_uncertainty": 0.1058,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25789,11 +25789,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 258926.59,
+      "sales_per_day": 244438.49,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0806,
+      "sales_uncertainty": 0.1063,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25855,11 +25855,11 @@
           "value": "$250"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 217882.87,
+      "sales_per_day": 205613.3,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0795,
+      "sales_uncertainty": 0.1059,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25922,11 +25922,11 @@
           "value": "$150"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 135537.55,
+      "sales_per_day": 131048.55,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0795,
+      "sales_uncertainty": 0.098,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -25989,11 +25989,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 115599.88,
+      "sales_per_day": 110918.27,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0802,
+      "sales_uncertainty": 0.101,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26055,11 +26055,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 46374.44,
+      "sales_per_day": 43845.15,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0802,
+      "sales_uncertainty": 0.1058,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26123,11 +26123,11 @@
           "value": "$17"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 20593.81,
+      "sales_per_day": 19515.9,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0795,
+      "sales_uncertainty": 0.1046,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26190,11 +26190,11 @@
           "value": "$600"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 209188.23,
+      "sales_per_day": 199691.99,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0842,
+      "sales_uncertainty": 0.1061,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26258,11 +26258,11 @@
           "value": "$150"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 250208.91,
+      "sales_per_day": 240304.79,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0812,
+      "sales_uncertainty": 0.1016,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26325,11 +26325,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 102943.06,
+      "sales_per_day": 96951.23,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0808,
+      "sales_uncertainty": 0.1077,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26393,11 +26393,11 @@
           "value": "$250"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 173246.64,
+      "sales_per_day": 164968.73,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0748,
+      "sales_uncertainty": 0.0997,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26461,11 +26461,11 @@
           "value": "$10"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 26581.32,
+      "sales_per_day": 25366.13,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0807,
+      "sales_uncertainty": 0.1029,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26526,11 +26526,11 @@
           "value": "$20"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 11348.21,
+      "sales_per_day": 10925.89,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0825,
+      "sales_uncertainty": 0.102,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26593,11 +26593,11 @@
           "value": "$500"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 433262.57,
+      "sales_per_day": 414831.95,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0806,
+      "sales_uncertainty": 0.102,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26659,11 +26659,11 @@
           "value": "$250"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 427735.14,
+      "sales_per_day": 405830.46,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0795,
+      "sales_uncertainty": 0.1043,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26725,11 +26725,11 @@
           "value": "$200"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 165958.76,
+      "sales_per_day": 159990.72,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0803,
+      "sales_uncertainty": 0.0997,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26792,11 +26792,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 124597.6,
+      "sales_per_day": 118147.65,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0798,
+      "sales_uncertainty": 0.1043,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26859,11 +26859,11 @@
           "value": "$20"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 25285.58,
+      "sales_per_day": 23842.15,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0823,
+      "sales_uncertainty": 0.1085,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26925,11 +26925,11 @@
           "value": "$10"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 14362.62,
+      "sales_per_day": 13569.15,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0799,
+      "sales_uncertainty": 0.1059,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -26990,11 +26990,11 @@
           "value": "$300"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 275466.74,
+      "sales_per_day": 257409.92,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0816,
+      "sales_uncertainty": 0.1107,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27057,11 +27057,11 @@
           "value": "$150"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 163366.1,
+      "sales_per_day": 155923.07,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0813,
+      "sales_uncertainty": 0.1033,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27128,11 +27128,11 @@
           "value": "$100"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 223730.12,
+      "sales_per_day": 210899.58,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0789,
+      "sales_uncertainty": 0.106,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27195,11 +27195,11 @@
           "value": "$20"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 27504.57,
+      "sales_per_day": 25505.87,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0815,
+      "sales_uncertainty": 0.1134,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27262,11 +27262,11 @@
           "value": "$15"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 18524.66,
+      "sales_per_day": 17463.32,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0821,
+      "sales_uncertainty": 0.1085,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27328,11 +27328,11 @@
           "value": "$75"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 828107.62,
+      "sales_per_day": 786165.28,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0804,
+      "sales_uncertainty": 0.1044,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27391,11 +27391,11 @@
           "value": "$450"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 651773.92,
+      "sales_per_day": 623304.34,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0797,
+      "sales_uncertainty": 0.1017,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27459,11 +27459,11 @@
           "value": "$200"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 925923.11,
+      "sales_per_day": 893101.31,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0807,
+      "sales_uncertainty": 0.0997,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27525,11 +27525,11 @@
           "value": "$150"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 733994.27,
+      "sales_per_day": 708535.86,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0809,
+      "sales_uncertainty": 0.0996,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27592,10 +27592,10 @@
           "value": "$75"
         }
       ],
-      "sales_days": 26.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 563700.53,
-      "sales_readings": 8,
+      "sales_per_day": 510428.73,
+      "sales_readings": 9,
       "sales_uncertainty": 0.0995,
       "sales_why": null,
       "source_pages": [
@@ -27659,11 +27659,11 @@
           "value": "$50"
         }
       ],
-      "sales_days": 31.9,
+      "sales_days": 32.5,
       "sales_end_date": null,
-      "sales_per_day": 147021.16,
+      "sales_per_day": 143758.45,
       "sales_readings": 9,
-      "sales_uncertainty": 0.0819,
+      "sales_uncertainty": 0.0962,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27726,11 +27726,11 @@
           "value": "$40"
         }
       ],
-      "sales_days": 12.1,
+      "sales_days": 17.7,
       "sales_end_date": null,
-      "sales_per_day": 120811.35,
-      "sales_readings": 5,
-      "sales_uncertainty": 0.2226,
+      "sales_per_day": 90019.51,
+      "sales_readings": 6,
+      "sales_uncertainty": 0.2101,
       "sales_why": null,
       "source_pages": [
         "remaining"
@@ -27821,6 +27821,472 @@
       "tier_originals_other": {},
       "top_prize_value": "$2,500",
       "top_prizes_remaining": 8,
+      "top_prizes_total": null,
+      "total_is_estimate": true
+    },
+    "1815": {
+      "claim_deadline": null,
+      "detail_id": null,
+      "first_seen": "2026-12-28T12:55:47Z",
+      "game_number": "1815",
+      "last_changed": null,
+      "name": "500X the Money",
+      "odds": null,
+      "on_sale_date": "12/2026",
+      "payout_pct": 80.28,
+      "price": 50.0,
+      "prize_tiers": [
+        {
+          "remaining": 20,
+          "value": "$500,000"
+        },
+        {
+          "remaining": 20,
+          "value": "$50,000"
+        },
+        {
+          "remaining": 2065,
+          "value": "$25,000"
+        },
+        {
+          "remaining": 5343,
+          "value": "$2,500"
+        },
+        {
+          "remaining": 1601,
+          "value": "$1,000"
+        },
+        {
+          "remaining": 65858,
+          "value": "$500"
+        }
+      ],
+      "sales_days": 0.0,
+      "sales_end_date": null,
+      "sales_per_day": null,
+      "sales_readings": 0,
+      "sales_uncertainty": null,
+      "sales_why": "PA's printed prize list for this game couldn't be checked against its odds, so its prizes can't be turned into tickets sold.",
+      "source_pages": [
+        "remaining"
+      ],
+      "status": "active",
+      "tickets_printed": 5400000,
+      "tier_originals": {
+        "100.0": 118800,
+        "1000.0": 1575,
+        "250.0": 172800,
+        "2500.0": 5265,
+        "25000.0": 2025,
+        "50.0": 1058400,
+        "500.0": 64800,
+        "50000.0": 20,
+        "500000.0": 20
+      },
+      "tier_originals_other": {},
+      "top_prize_value": "$500,000",
+      "top_prizes_remaining": 20,
+      "top_prizes_total": null,
+      "total_is_estimate": true
+    },
+    "1816": {
+      "claim_deadline": null,
+      "detail_id": null,
+      "first_seen": "2026-12-28T12:55:47Z",
+      "game_number": "1816",
+      "last_changed": null,
+      "name": "200X the Money",
+      "odds": null,
+      "on_sale_date": "12/2026",
+      "payout_pct": 78.44,
+      "price": 20.0,
+      "prize_tiers": [
+        {
+          "remaining": 20,
+          "value": "$200,000"
+        },
+        {
+          "remaining": 20,
+          "value": "$20,000"
+        },
+        {
+          "remaining": 125,
+          "value": "$10,000"
+        },
+        {
+          "remaining": 5239,
+          "value": "$4,000"
+        },
+        {
+          "remaining": 2795,
+          "value": "$2,000"
+        },
+        {
+          "remaining": 8809,
+          "value": "$500"
+        }
+      ],
+      "sales_days": 0.0,
+      "sales_end_date": null,
+      "sales_per_day": null,
+      "sales_readings": 0,
+      "sales_uncertainty": null,
+      "sales_why": "PA's printed prize list for this game couldn't be checked against its odds, so its prizes can't be turned into tickets sold.",
+      "source_pages": [
+        "remaining"
+      ],
+      "status": "active",
+      "tickets_printed": 7200000,
+      "tier_originals": {
+        "100.0": 72000,
+        "10000.0": 125,
+        "20.0": 1584000,
+        "200.0": 96000,
+        "2000.0": 2760,
+        "20000.0": 20,
+        "200000.0": 20,
+        "40.0": 408000,
+        "4000.0": 5160,
+        "50.0": 48000,
+        "500.0": 8700
+      },
+      "tier_originals_other": {},
+      "top_prize_value": "$200,000",
+      "top_prizes_remaining": 20,
+      "top_prizes_total": null,
+      "total_is_estimate": true
+    },
+    "1817": {
+      "claim_deadline": null,
+      "detail_id": null,
+      "first_seen": "2026-12-28T12:55:47Z",
+      "game_number": "1817",
+      "last_changed": null,
+      "name": "100X the Money",
+      "odds": null,
+      "on_sale_date": "12/2026",
+      "payout_pct": 76.82,
+      "price": 10.0,
+      "prize_tiers": [
+        {
+          "remaining": 20,
+          "value": "$100,000"
+        },
+        {
+          "remaining": 60,
+          "value": "$10,000"
+        },
+        {
+          "remaining": 455,
+          "value": "$5,000"
+        },
+        {
+          "remaining": 13234,
+          "value": "$1,000"
+        },
+        {
+          "remaining": 1662,
+          "value": "$500"
+        },
+        {
+          "remaining": 6895,
+          "value": "$200"
+        }
+      ],
+      "sales_days": 0.0,
+      "sales_end_date": null,
+      "sales_per_day": null,
+      "sales_readings": 0,
+      "sales_uncertainty": null,
+      "sales_why": "PA's printed prize list for this game couldn't be checked against its odds, so its prizes can't be turned into tickets sold.",
+      "source_pages": [
+        "remaining"
+      ],
+      "status": "active",
+      "tickets_printed": 10800000,
+      "tier_originals": {
+        "10.0": 2196000,
+        "100.0": 180000,
+        "1000.0": 12960,
+        "10000.0": 60,
+        "100000.0": 20,
+        "20.0": 792000,
+        "200.0": 6750,
+        "50.0": 144000,
+        "500.0": 1620,
+        "5000.0": 450
+      },
+      "tier_originals_other": {},
+      "top_prize_value": "$100,000",
+      "top_prizes_remaining": 20,
+      "top_prizes_total": null,
+      "total_is_estimate": true
+    },
+    "1818": {
+      "claim_deadline": null,
+      "detail_id": null,
+      "first_seen": "2026-12-28T12:55:47Z",
+      "game_number": "1818",
+      "last_changed": null,
+      "name": "50X the Money",
+      "odds": null,
+      "on_sale_date": "12/2026",
+      "payout_pct": 74.49,
+      "price": 5.0,
+      "prize_tiers": [
+        {
+          "remaining": 20,
+          "value": "$50,000"
+        },
+        {
+          "remaining": 20,
+          "value": "$5,000"
+        },
+        {
+          "remaining": 285,
+          "value": "$1,000"
+        },
+        {
+          "remaining": 1790,
+          "value": "$500"
+        },
+        {
+          "remaining": 20570,
+          "value": "$250"
+        },
+        {
+          "remaining": 8908,
+          "value": "$100"
+        }
+      ],
+      "sales_days": 0.0,
+      "sales_end_date": null,
+      "sales_per_day": null,
+      "sales_readings": 0,
+      "sales_uncertainty": null,
+      "sales_why": "PA's printed prize list for this game couldn't be checked against its odds, so its prizes can't be turned into tickets sold.",
+      "source_pages": [
+        "remaining"
+      ],
+      "status": "active",
+      "tickets_printed": 8400000,
+      "tier_originals": {
+        "10.0": 462000,
+        "100.0": 8750,
+        "1000.0": 280,
+        "20.0": 238000,
+        "250.0": 20230,
+        "5.0": 1484000,
+        "50.0": 126000,
+        "500.0": 1750,
+        "5000.0": 20,
+        "50000.0": 20
+      },
+      "tier_originals_other": {},
+      "top_prize_value": "$50,000",
+      "top_prizes_remaining": 20,
+      "top_prizes_total": null,
+      "total_is_estimate": true
+    },
+    "1819": {
+      "claim_deadline": null,
+      "detail_id": null,
+      "first_seen": "2026-12-28T12:55:47Z",
+      "game_number": "1819",
+      "last_changed": null,
+      "name": "White Hot Bingo",
+      "odds": null,
+      "on_sale_date": "12/2026",
+      "payout_pct": 70.5,
+      "price": 3.0,
+      "prize_tiers": [
+        {
+          "remaining": 10,
+          "value": "$25,000"
+        },
+        {
+          "remaining": 209,
+          "value": "$1,000"
+        },
+        {
+          "remaining": 768,
+          "value": "$500"
+        },
+        {
+          "remaining": 2318,
+          "value": "$200"
+        },
+        {
+          "remaining": 6287,
+          "value": "$100"
+        },
+        {
+          "remaining": 42968,
+          "value": "$50"
+        }
+      ],
+      "sales_days": 0.0,
+      "sales_end_date": null,
+      "sales_per_day": null,
+      "sales_readings": 0,
+      "sales_uncertainty": null,
+      "sales_why": "PA's printed prize list for this game couldn't be checked against its odds, so its prizes can't be turned into tickets sold.",
+      "source_pages": [
+        "remaining"
+      ],
+      "status": "active",
+      "tickets_printed": 6000000,
+      "tier_originals": {
+        "10.0": 198000,
+        "100.0": 6150,
+        "1000.0": 200,
+        "20.0": 54000,
+        "200.0": 2250,
+        "25000.0": 10,
+        "3.0": 930000,
+        "30.0": 42000,
+        "5.0": 318000,
+        "50.0": 42000,
+        "500.0": 750
+      },
+      "tier_originals_other": {},
+      "top_prize_value": "$25,000",
+      "top_prizes_remaining": 10,
+      "top_prizes_total": null,
+      "total_is_estimate": true
+    },
+    "1820": {
+      "claim_deadline": null,
+      "detail_id": null,
+      "first_seen": "2026-12-28T12:55:47Z",
+      "game_number": "1820",
+      "last_changed": null,
+      "name": "Wild About You",
+      "odds": null,
+      "on_sale_date": "12/2026",
+      "payout_pct": 70.47,
+      "price": 3.0,
+      "prize_tiers": [
+        {
+          "remaining": 7,
+          "value": "$14,000"
+        },
+        {
+          "remaining": 19,
+          "value": "$1,000"
+        },
+        {
+          "remaining": 677,
+          "value": "$400"
+        },
+        {
+          "remaining": 2283,
+          "value": "$100"
+        },
+        {
+          "remaining": 8406,
+          "value": "$40"
+        },
+        {
+          "remaining": 100688,
+          "value": "$20"
+        }
+      ],
+      "sales_days": 0.0,
+      "sales_end_date": null,
+      "sales_per_day": null,
+      "sales_readings": 0,
+      "sales_uncertainty": null,
+      "sales_why": "PA's printed prize list for this game couldn't be checked against its odds, so its prizes can't be turned into tickets sold.",
+      "source_pages": [
+        "remaining"
+      ],
+      "status": "active",
+      "tickets_printed": 4800000,
+      "tier_originals": {
+        "100.0": 2160,
+        "1000.0": 19,
+        "14.0": 38400,
+        "14000.0": 7,
+        "2.0": 638400,
+        "20.0": 96000,
+        "3.0": 144000,
+        "4.0": 288000,
+        "40.0": 8000,
+        "400.0": 640,
+        "7.0": 76800
+      },
+      "tier_originals_other": {},
+      "top_prize_value": "$14,000",
+      "top_prizes_remaining": 7,
+      "top_prizes_total": null,
+      "total_is_estimate": true
+    },
+    "1821": {
+      "claim_deadline": null,
+      "detail_id": null,
+      "first_seen": "2026-12-28T12:55:47Z",
+      "game_number": "1821",
+      "last_changed": null,
+      "name": "UNO\u2122",
+      "odds": null,
+      "on_sale_date": "12/2026",
+      "payout_pct": 65.64,
+      "price": 1.0,
+      "prize_tiers": [
+        {
+          "remaining": 20,
+          "value": "$2,000"
+        },
+        {
+          "remaining": 142,
+          "value": "$400"
+        },
+        {
+          "remaining": 145,
+          "value": "$200"
+        },
+        {
+          "remaining": 857,
+          "value": "$100"
+        },
+        {
+          "remaining": 1809,
+          "value": "$40"
+        },
+        {
+          "remaining": 5748,
+          "value": "$30"
+        }
+      ],
+      "sales_days": 0.0,
+      "sales_end_date": null,
+      "sales_per_day": null,
+      "sales_readings": 0,
+      "sales_uncertainty": null,
+      "sales_why": "PA's printed prize list for this game couldn't be checked against its odds, so its prizes can't be turned into tickets sold.",
+      "source_pages": [
+        "remaining"
+      ],
+      "status": "active",
+      "tickets_printed": 8400000,
+      "tier_originals": {
+        "1.0": 974400,
+        "10.0": 100800,
+        "100.0": 840,
+        "2.0": 470400,
+        "20.0": 26600,
+        "200.0": 140,
+        "2000.0": 20,
+        "3.0": 168000,
+        "30.0": 5600,
+        "4.0": 277200,
+        "40.0": 1750,
+        "400.0": 140
+      },
+      "tier_originals_other": {},
+      "top_prize_value": "$2,000",
+      "top_prizes_remaining": 20,
       "top_prizes_total": null,
       "total_is_estimate": true
     }
