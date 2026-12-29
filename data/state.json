@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-28T12:55:47Z",
+  "captured_at": "2026-12-29T00:34:09Z",
   "games": {
     "1188": {
       "claim_deadline": null,
@@ -28165,7 +28165,7 @@
       "odds": null,
       "on_sale_date": "12/2026",
       "payout_pct": 70.47,
-      "price": 3.0,
+      "price": 2.0,
       "prize_tiers": [
         {
           "remaining": 7,

@@ -1,14 +1,8 @@
-# Valley Lotto report — 2026-12-28T12:55:47Z
+# Valley Lotto report — 2026-12-29T00:34:09Z
 
-## ⚠️ 7 new alert(s)
+## ✅ No new alerts
 
-- 🔵 🆕 New game now on sale: #1815 500X the Money ($50) — consider stocking it.
-- 🔵 🆕 New game now on sale: #1816 200X the Money ($20) — consider stocking it.
-- 🔵 🆕 New game now on sale: #1817 100X the Money ($10) — consider stocking it.
-- 🔵 🆕 New game now on sale: #1818 50X the Money ($5) — consider stocking it.
-- 🔵 🆕 New game now on sale: #1819 White Hot Bingo ($3) — consider stocking it.
-- 🔵 🆕 New game now on sale: #1820 Wild About You ($3) — consider stocking it.
-- 🔵 🆕 New game now on sale: #1821 UNO™ ($1) — consider stocking it.
+Nothing ended and nothing crossed your low-prize threshold since the last run.
 
 ## 🆕 New games just on sale (7)
 
@@ -16,8 +10,8 @@
 - **#1816 200X the Money** ($20, odds —, on sale 12/2026)
 - **#1817 100X the Money** ($10, odds —, on sale 12/2026)
 - **#1818 50X the Money** ($5, odds —, on sale 12/2026)
-- **#1820 Wild About You** ($3, odds —, on sale 12/2026)
 - **#1819 White Hot Bingo** ($3, odds —, on sale 12/2026)
+- **#1820 Wild About You** ($2, odds —, on sale 12/2026)
 - **#1821 UNO™** ($1, odds —, on sale 12/2026)
 
 ## Best games to bring in (fresh, by price)
