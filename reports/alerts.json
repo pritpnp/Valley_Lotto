@@ -1,18 +1,1 @@
-[
-  {
-    "kind": "low_prizes",
-    "game_number": "1794",
-    "name": "$20 Frenzy",
-    "severity": "info",
-    "message": "A game is running low \u2014 consider swapping it for a fresh game: #1794 $20 Frenzy (only 35% of top prizes left (35/100)).",
-    "owned": false,
-    "details": {
-      "reasons": [
-        "only 35% of top prizes left (35/100)"
-      ],
-      "top_prizes_remaining": 35,
-      "top_prizes_total": 100,
-      "top_prize_value": "$2,000"
-    }
-  }
-]
+[]

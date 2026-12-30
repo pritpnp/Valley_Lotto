@@ -1,8 +1,8 @@
-# Valley Lotto report — 2026-12-29T22:06:41Z
+# Valley Lotto report — 2026-12-30T11:42:41Z
 
-## ⚠️ 1 new alert(s)
+## ✅ No new alerts
 
-- 🔵 A game is running low — consider swapping it for a fresh game: #1794 $20 Frenzy (only 35% of top prizes left (35/100)).
+Nothing ended and nothing crossed your low-prize threshold since the last run.
 
 ## 🆕 New games just on sale (7)
 
